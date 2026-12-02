@@ -298,6 +298,20 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
+### [Advent of Code 2026 Day 2: A Robot on a Six-Color Loop in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-2)
+_3 Dec 2026_
+
+My Advent of Code 2026 Day 2 solution in TypeScript: modular arithmetic for a robot on a repeating track, a greedy rearrange with six counters, and why the robot never needs to know where it is.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2026 Day 1: Counting IDs in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-1)
+_2 Dec 2026_
+
+My Advent of Code 2026 Day 1 solution in TypeScript: count IDs with a Map, sort by frequency, and the trailing space that quietly broke part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [The 25-Hour Build Was a Queue](https://www.fbritoferreira.com/blog/the-25-hour-build-was-a-queue)
 _11 Oct 2026_
 
