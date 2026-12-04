@@ -298,6 +298,13 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
+### [Advent of Code 2026 Day 3: Counting Squares in a Forest in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-3)
+_4 Dec 2026_
+
+My Advent of Code 2026 Day 3 solution in TypeScript: row bitmasks for the grid-aligned squares, then every pair of trees as a side for the rotated ones.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Advent of Code 2026 Day 2: A Robot on a Six-Color Loop in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-2)
 _3 Dec 2026_
 
