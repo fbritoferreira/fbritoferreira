@@ -298,6 +298,27 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
+### [Advent of Code 2026 Day 6: Untangling a Grid of Lights in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-6)
+_7 Dec 2026_
+
+My Advent of Code 2026 Day 6 solution in TypeScript: rebuilding a scrambled square grid from two breadth-first searches, then fitting a rotation from three pinned points.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2026 Day 5: Every Number a Fancy Microwave Can Show in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-5)
+_6 Dec 2026_
+
+My Advent of Code 2026 Day 5 solution in TypeScript: a breadth-first search over microwave screen values, with each button parsed into a function and a flat array for the four-digit screen.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2026 Day 4: Repairing Barcodes With Repeating Patterns in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-4)
+_5 Dec 2026_
+
+My Advent of Code 2026 Day 4 solution in TypeScript: the shortest repeating pattern that matches a barcode with unreadable colors, checked using only the colors that are known.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Advent of Code 2026 Day 3: Counting Squares in a Forest in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-3)
 _4 Dec 2026_
 
