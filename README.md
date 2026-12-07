@@ -1,6 +1,6 @@
 # Filipe Brito Ferreira
 
-> Front-end platform engineer, 11 years across streaming, marketplaces, and real estate at Sky, Roku, and Property Finder. Led the front-end side of Sky's 12-territory app consolidation, engineered Roku's design system for the web platform, and owned the performance and SEO platform behind Property Finder's core website. Shipped production AI features on that platform foundation, from an AI support chat at Roku to the PF Scout assistant at Property Finder. Promoted twice at Sky; co-founded the GraphQL BFF as a two-engineer innovation project and grew it into a dedicated team; mentor to 5 engineers.
+> AI product engineer, 11 years across streaming, marketplaces, and real estate at Sky, Roku, and Property Finder. Ships LLM features to production end to end: built Roku's AI support chat with multi-LLM routing over knowledge-base retrieval, and architected PF Scout, Property Finder's public AI property assistant, with token-by-token streaming. Brings the platform depth that keeps those features fast and reliable: led the front-end side of Sky's 12-territory app consolidation, engineered Roku's design system for the web platform, and owned the performance and SEO platform behind Property Finder's core website. Promoted twice at Sky; co-founded the GraphQL BFF as a two-engineer innovation project and grew it into a dedicated team; mentor to 5 engineers.
 
 
 ---
@@ -17,13 +17,18 @@
 ## Availability & Languages
 
 - **Location:** Dubai Hills Estate, United Arab Emirates
-- **Right to work:** United Arab Emirates, Portugal, United States
+- **Right to work:** United Arab Emirates, United Kingdom, Portugal
+- **Relocation with visa sponsorship:** United States
 - **Remote:** Yes  |  **Relocation:** Yes  |  **Travel:** Yes
 - **Languages:** English, Portuguese, Spanish
 
 ---
 
 ## Skills
+
+**AI Product Engineering:**
+
+LLMs (GPT, Claude) _(3y)_, OpenAI & Anthropic APIs _(3y)_, Streaming LLM UX (SSE) _(1y)_, Multi-LLM Routing & Retrieval (RAG) _(3y)_, Chatbot Development _(3y)_
 
 **Platform Engineering:**
 
@@ -45,10 +50,6 @@ Node.js _(11y)_, GraphQL & BFF _(8y)_, REST APIs _(11y)_, PostgreSQL _(11y)_, Re
 
 AWS _(11y)_, Cloudflare (Pages, Workers) _(4y)_, Docker _(11y)_, Kubernetes _(11y)_
 
-**AI & ML:**
-
-LLMs (GPT, Claude) _(3y)_, OpenAI & Anthropic APIs _(3y)_, Chatbot Development _(3y)_
-
 **Leadership:**
 
 Technical Leadership _(8y)_, Team Building _(8y)_, Mentoring _(3y)_
@@ -62,7 +63,7 @@ Technical Leadership _(8y)_, Team Building _(8y)_, Mentoring _(3y)_
 _[Property Finder](https://www.propertyfinder.ae/) | Jul 2025 – Sep 2026_
 Location: Dubai, UAE
 
-Growth Engineering team at Property Finder, the largest real estate marketplace in the UAE. Owned SEO, performance, and feature development for user acquisition.
+Growth Engineering team at Property Finder, the largest real estate marketplace in the UAE. Shipped the PF Scout AI property assistant and owned SEO, performance, and feature development for user acquisition.
 
 **Tech:** React, TypeScript, Web Performance, SEO, SEMrush, Node.js, Go, AWS
 
@@ -70,9 +71,9 @@ Growth Engineering team at Property Finder, the largest real estate marketplace 
 
 **Responsibilities:**
 
+- Architected and shipped PF Scout v4, Property Finder's public AI property assistant: moved its response layer to Server-Sent Events for token-by-token streaming at a **500ms p95**, lifting lead conversion **10%**.
 - Rebuilt the shared CMS content layer behind every SEO-critical page on the core website: deduplicated upstream CMS calls and served them from a Redis-backed cache, cutting page response times from **500ms to 5ms**.
 - Owned performance and SEO engineering across the core website: removed render-blocking resources, optimised images, added progressive loading; search page load time down **33%**, and organic share of voice reached company records at **52%** for rentals and **58%** for sales.
-- Architected and shipped PF Scout v4, Property Finder's public AI property assistant: moved its response layer to Server-Sent Events for token-by-token streaming at a **500ms p95**, lifting lead conversion **10%**.
 - Owned user-generated content features (agent Q&A, property reviews) end to end: content pipeline, moderation system, and frontend.
 - Mentored **2** junior engineers and coordinated SEO initiatives with **5+** external stakeholders on third-party integrations.
 
@@ -88,7 +89,7 @@ Growth Engineering team at Property Finder, the largest real estate marketplace 
 _[Roku](https://www.roku.com/) | Feb 2023 – Jun 2025_
 Location: Manchester, UK
 
-Front-end engineer on Roku's web platform. Built AI-powered customer support UI and shared web frameworks consumed across 10+ device platforms.
+Built Roku's AI-powered customer support chat and the shared web frameworks and design system consumed across 10+ device platforms.
 
 **Tech:** React, TypeScript, GraphQL, Web Performance, Node.js, AWS, LLMs, Python
 
@@ -96,10 +97,10 @@ Front-end engineer on Roku's web platform. Built AI-powered customer support UI 
 
 **Responsibilities:**
 
-- Led the engineering side of Roku's design system replatform, shipping component libraries across web, mobile, and TV for **5** business units.
-- Built shared web frameworks adopted by teams across **10+** device platforms, cutting new-feature development time **30%**.
 - Built the AI support chat front end and its integration with the vendor's platform, wiring multi-LLM routing (Claude, GPT-4) over knowledge-base retrieval; response times went from hours to seconds.
 - Reached **48%** containment on the chat, documented in the vendor's published case study; chat share of contacts rose from **30% to 43%** while phone fell from **70% to 57%**.
+- Led the engineering side of Roku's design system replatform, shipping component libraries across web, mobile, and TV for **5** business units.
+- Built shared web frameworks adopted by teams across **10+** device platforms, cutting new-feature development time **30%**.
 - Mentored **3** junior developers and worked with **12+** engineers across functions on platform reliability.
 
 **Achievements:**
@@ -233,11 +234,17 @@ Sole web developer for 4 high-profile websites at Cambridge Analytica/SCL Group.
 
 **Tech:** React, Redux, Node.js, Express, Drupal, D3.js, Scala, AWS, Kubernetes
 
-### [NOW TV / Peacock TV](https://www.fbritoferreira.com/projects/nowtv/)
+### [NOW TV, Peacock TV and SkyShowtime](https://www.fbritoferreira.com/projects/nowtv/)
 
-Rebuilt NOW TV's Apple TV and Roku apps with React Native, slashed CI/CD from 25 hours to 1.5 hours, consolidated 12 European territory apps into 2 (83% less code), and built a GraphQL BFF with 99.9% uptime.
+Front end for Sky's streaming apps NOW TV, Peacock TV and SkyShowtime: rebuilt the Apple TV and Roku apps in React Native, slashed CI/CD from 25 hours to 1.5 hours, consolidated 12 European territory apps into 2 (83% less code), and built a GraphQL BFF with 99.9% uptime.
 
 **Tech:** React, React Native, Redux, Node.js, GraphQL, Apple TV, Roku
+
+### [Open GTA 6 Map](https://www.fbritoferreira.com/projects/open-gta6-map/)
+
+Open-source, GPU-rendered map of GTA 6's Leonida with thousands of collectibles and activities, offline support, fuzzy search, and an open JSON dataset other sites build on.
+
+**Tech:** TypeScript, SolidJS, MapLibre GL, Vite, Playwright, GitHub Pages
 
 ### [Pangea Data Platform](https://www.fbritoferreira.com/projects/pangea-data-platform/)
 
@@ -275,6 +282,12 @@ Developer on SCL Group's data-driven campaign platform for Ted Cruz: OCEAN perso
 
 **Tech:** D3.js, React, Node.js, PHP, Facebook Ads, Google Ads
 
+### [The Hunt: Trophy and Achievement Tracker](https://www.fbritoferreira.com/projects/the-hunt-trophies/)
+
+Solo-built live tracker for PlayStation trophies and Xbox and Steam achievements, with stream overlays for OBS, a completion planner, leaderboards and Discord alerts, running on Cloudflare Workers and D1.
+
+**Tech:** TypeScript, Cloudflare Workers, D1, Better Auth, Satori, Rust
+
 ### [Trump Campaign 2016](https://www.fbritoferreira.com/projects/trump-campaign/)
 
 Technical lead for Syphon, a data visualization platform powering the 2016 Trump campaign's media strategy across social and traditional channels: achieving $0.20 spent for every $1 spent by the opposition.
@@ -297,6 +310,13 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 ## Writing & Publications
+
+### [Two Years Later: The Decline of Western Game Dev Got Worse](https://www.fbritoferreira.com/blog/decline-of-western-game-development-two-years-later)
+_18 Jan 2027_
+
+Two years on from my post on the decline of Western game development: 2026 layoffs beat 2025, Bluepoint and BioWare closed, and creative leads keep leaving.
+
+**Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
 
 ### [Advent of Code 2026 Day 6: Untangling a Grid of Lights in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-6)
 _7 Dec 2026_
@@ -409,6 +429,13 @@ _17 Nov 2025_
 Open-source TypeScript client for Strapi CMS v5 with full type safety, CRUD + upsert operations, advanced filtering, i18n support, and minimal dependencies. Built to eliminate boilerplate in content-driven apps.
 
 **Tags:** typescript, strapi, open-source, developer-tools, headless-cms
+
+### [The Decline of Western Video Game Development](https://www.fbritoferreira.com/blog/game-industy-software-downfall)
+_2 Jan 2025_
+
+Why AAA game failures like Justice League and Concord point to systemic software engineering problems: talent exodus into management, broken mentorship pipelines, and Silicon Valley growth-at-all-costs culture.
+
+**Tags:** software-engineering, gaming-industry, management, talent-retention, mentorship
 
 ### [From Coding Challenges to Real-World Skills: Rethinking the Modern Interview Process](https://www.fbritoferreira.com/blog/rethinking-tech-interviews)
 _8 Sept 2024_
