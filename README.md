@@ -311,12 +311,40 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
+### [AI Is Squeezing Games From Both Ends](https://www.fbritoferreira.com/blog/ai-is-squeezing-games-from-both-ends)
+_1 Mar 2027_
+
+AI is pushing up the price of RAM, GPUs and consoles, and changing how games get made. What it means for players, and why memory won't get cheaper in 2027.
+
+**Tags:** gaming-industry, ai, pc-hardware, memory-prices, gpu-prices
+
+### [You Don't Own the Games You Buy Anymore](https://www.fbritoferreira.com/blog/you-dont-own-the-games-you-buy)
+_8 Feb 2027_
+
+Sony will stop making PlayStation game discs in 2028, console prices went up again in 2026, and shut-down games stay dead. What players can still do about it.
+
+**Tags:** gaming-industry, digital-ownership, stop-killing-games, playstation, consumer-rights
+
 ### [Two Years Later: The Decline of Western Game Dev Got Worse](https://www.fbritoferreira.com/blog/decline-of-western-game-development-two-years-later)
 _18 Jan 2027_
 
 Two years on from my post on the decline of Western game development: 2026 layoffs beat 2025, Bluepoint and BioWare closed, and creative leads keep leaving.
 
 **Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
+
+### [Advent of Code 2026 Day 8: Tracing Letters Back to the Seed in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-8)
+_9 Dec 2026_
+
+My Advent of Code 2026 Day 8 solution in TypeScript: reading letters 100 trillion places into a self-copying string without building it, by tracing each one back to the seed.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2026 Day 7: Finding X with a Linear System in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-7)
+_8 Dec 2026_
+
+My Advent of Code 2026 Day 7 solution in TypeScript: turning location instructions into linear equations and solving them with sparse Gauss-Jordan elimination.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
 
 ### [Advent of Code 2026 Day 6: Untangling a Grid of Lights in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-6)
 _7 Dec 2026_
@@ -433,7 +461,7 @@ Open-source TypeScript client for Strapi CMS v5 with full type safety, CRUD + up
 ### [The Decline of Western Video Game Development](https://www.fbritoferreira.com/blog/game-industy-software-downfall)
 _2 Jan 2025_
 
-Why AAA game failures like Justice League and Concord point to systemic software engineering problems: talent exodus into management, broken mentorship pipelines, and Silicon Valley growth-at-all-costs culture.
+Why AAA failures like Justice League and Concord point to deeper problems: talent lost to management, broken mentorship and growth-at-all-costs culture.
 
 **Tags:** software-engineering, gaming-industry, management, talent-retention, mentorship
 
