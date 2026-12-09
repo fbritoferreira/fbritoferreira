@@ -332,6 +332,13 @@ Two years on from my post on the decline of Western game development: 2026 layof
 
 **Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
 
+### [Advent of Code 2026 Day 9: Repairing a Circuit by Deduction in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-9)
+_10 Dec 2026_
+
+My Advent of Code 2026 Day 9 solution in TypeScript: constraint propagation over a grid of pipe-shaped traces, then a small backtracking search for the one loop that covers the board.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Advent of Code 2026 Day 8: Tracing Letters Back to the Seed in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-8)
 _9 Dec 2026_
 
