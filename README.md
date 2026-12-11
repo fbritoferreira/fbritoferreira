@@ -332,6 +332,20 @@ Two years on from my post on the decline of Western game development: 2026 layof
 
 **Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
 
+### [Advent of Code 2026 Day 10: Herding Robots with A* in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-10)
+_11 Dec 2026_
+
+My Advent of Code 2026 Day 10 solution in TypeScript: A* over robot positions with a bucket queue, using a cheapest-matching estimate for part 1 and the farthest robot's distance for part 2's broadcast mode.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2026 Day 11: Running a One-Register Program Backwards in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-11)
+_11 Dec 2026_
+
+My Advent of Code 2026 Day 11 solution in TypeScript: run a guarded one-register program forwards, then count its preimages by tracking output ranges with a count instead of every input stretch.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Advent of Code 2026 Day 9: Repairing a Circuit by Deduction in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-9)
 _10 Dec 2026_
 
@@ -458,6 +472,90 @@ A simple way to manage shell secrets using Bitwarden CLI and macOS Keychain, no 
 
 **Tags:** security, devtools, shell, open-source, software-engineering
 
+### [Advent of Code 2025 Day 12: Packing Presents and Skipping the Search in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-12)
+_13 Dec 2025_
+
+My Advent of Code 2025 Day 12 solution in TypeScript: two counting checks that settle most regions without placing a single present, with a backtracking search for the rest.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 11: Counting Paths Through a DAG in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-11)
+_12 Dec 2025_
+
+My Advent of Code 2025 Day 11 solution in TypeScript: memoized path counts over a directed acyclic graph, and for part 2, multiplying the counts of each leg instead of tracking which devices a path has seen.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 10: Button Presses by Parity and Halving in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-10)
+_11 Dec 2025_
+
+My Advent of Code 2025 Day 10 solution in TypeScript: XOR bitmasks in Gray-code order for the light toggles, then a recursion that fixes each counter's parity and halves what's left for the joltage targets.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 9: Rectangles Inside a Polygon with Coordinate Compression in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-9)
+_10 Dec 2025_
+
+My Advent of Code 2025 Day 9 solution in TypeScript: compress a huge grid down to the coordinates that matter, flood-fill the outside of the loop, and check each candidate rectangle with a 2D prefix sum.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 8: Joining Circuits with Union-Find in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-8)
+_9 Dec 2025_
+
+My Advent of Code 2025 Day 8 solution in TypeScript: sort every pair of junction boxes by distance, join them with union-find, and keep going past part 1 until Kruskal's algorithm leaves one circuit.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 7: Counting Beam Timelines Row by Row in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-7)
+_8 Dec 2025_
+
+My Advent of Code 2025 Day 7 solution in TypeScript: one pass down the grid that keeps a count of timelines per column, which answers both the split count and the timeline count.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 6: Reading a Worksheet by Rows and by Columns in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-6)
+_7 Dec 2025_
+
+My Advent of Code 2025 Day 6 solution in TypeScript: split a wide text worksheet into blocks at all-space columns, then read each block's numbers across the rows for part 1 and down the columns for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 5: Merging Overlapping Ranges in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-5)
+_6 Dec 2025_
+
+My Advent of Code 2025 Day 5 solution in TypeScript: sort and merge the fresh-ID ranges once, then binary search each ingredient for part 1 and add up the merged lengths for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 4: Peeling Paper Rolls with a Worklist in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-4)
+_5 Dec 2025_
+
+My Advent of Code 2025 Day 4 solution in TypeScript: count each roll's neighbors once, then remove reachable rolls from a stack and only revisit the neighbors whose count just dropped.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 3: Picking the Largest Digits Greedily in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-3)
+_4 Dec 2025_
+
+My Advent of Code 2025 Day 3 solution in TypeScript: build the largest k-digit number from a row of digits by greedily taking the biggest digit that still leaves room for the rest.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 2: Summing Repeated-Digit IDs Without Scanning in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-2)
+_3 Dec 2025_
+
+My Advent of Code 2025 Day 2 solution in TypeScript: treat repeated-digit IDs as multiples of 1001-style numbers, sum them as arithmetic series, and use inclusion-exclusion over primes for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2025 Day 1: Counting Zeros on a Safe Dial in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2025/day-1)
+_2 Dec 2025_
+
+My Advent of Code 2025 Day 1 solution in TypeScript: count how often a 100-number dial passes zero with one floor division per rotation instead of stepping click by click.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Introducing @fbritoferreira/strapi: A Lightweight TypeScript Client for Strapi CMS v5](https://www.fbritoferreira.com/blog/lightweight-typescript-client-strapi-cms-v5-with-upsert)
 _17 Nov 2025_
 
@@ -472,6 +570,181 @@ Why AAA failures like Justice League and Concord point to deeper problems: talen
 
 **Tags:** software-engineering, gaming-industry, management, talent-retention, mentorship
 
+### [Advent of Code 2024 Day 25: Fitting Keys to Locks With Bitmasks in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-25)
+_26 Dec 2024_
+
+My Advent of Code 2024 Day 25 solution in TypeScript: turn each lock and key schematic into a bitmask of its filled cells, and a pair fits when the masks share no bits.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 24: Finding Swapped Wires in a Ripple-Carry Adder in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-24)
+_25 Dec 2024_
+
+My Advent of Code 2024 Day 24 solution in TypeScript: simulate the gates with a memoised lookup, then find the swapped outputs by checking every gate against the fixed shape of a ripple-carry adder.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 23: Triangles and the Largest Clique at the LAN Party in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-23)
+_24 Dec 2024_
+
+My Advent of Code 2024 Day 23 solution in TypeScript: count each triangle once by only following names in sorted order, then find the largest clique with Bron-Kerbosch and a pivot.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 22: Monkey Market Secrets and Price-Change Windows in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-22)
+_23 Dec 2024_
+
+My Advent of Code 2024 Day 22 solution in TypeScript: the secret number generator as 32-bit bit operations, and every window of four price changes packed into one array index.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 21: Robots Typing on Keypads, Memoised by Depth in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-21)
+_22 Dec 2024_
+
+My Advent of Code 2024 Day 21 solution in TypeScript: every layer of keypads returns to A after each press, so the cost of one key-to-key move at one depth can be memoised and reused all the way up.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 20: Counting Race Track Cheats as Pairs of Path Cells in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-20)
+_21 Dec 2024_
+
+My Advent of Code 2024 Day 20 solution in TypeScript: the track is a single path, so a cheat is a jump between two of its cells, and both parts count pairs by Manhattan distance.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 19: Counting Towel Arrangements With Dynamic Programming in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-19)
+_20 Dec 2024_
+
+My Advent of Code 2024 Day 19 solution in TypeScript: count the ways to build each prefix of a design, looking up towels in a Set by the handful of lengths they come in.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 18: Binary Searching for the Byte That Blocks the Exit in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-18)
+_19 Dec 2024_
+
+My Advent of Code 2024 Day 18 solution in TypeScript: breadth-first search for the shortest path, and a binary search over how many bytes have fallen to find the first one that cuts the exit off.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 17: A 3-Bit Computer That Prints Itself in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-17)
+_18 Dec 2024_
+
+My Advent of Code 2024 Day 17 solution in TypeScript: a small interpreter for part 1, and for part 2 building register A three bits at a time from the end of the program.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 16: Reindeer Maze With Dijkstra Forwards and Backwards in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-16)
+_17 Dec 2024_
+
+My Advent of Code 2024 Day 16 solution in TypeScript: Dijkstra over (tile, facing) states for the lowest score, and a second Dijkstra from the end to find every tile on any best path.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 15: Pushing Boxes Around a Warehouse in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-15)
+_16 Dec 2024_
+
+My Advent of Code 2024 Day 15 solution in TypeScript: one push routine that gathers every cell a move would shift, follows the other half of wide boxes, and moves them farthest first.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 14: Finding a Christmas Tree in Robot Positions With Variance in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-14)
+_15 Dec 2024_
+
+My Advent of Code 2024 Day 14 solution in TypeScript: jump each robot straight to second 100 with modular arithmetic, then find the tree by minimising the spread of x and y separately and joining them with the Chinese remainder theorem.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 13: Solving Claw Machines With Cramer's Rule in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-13)
+_14 Dec 2024_
+
+My Advent of Code 2024 Day 13 solution in TypeScript: each claw machine is two linear equations in two unknowns, solved directly with Cramer's rule instead of searching button presses.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 12: Fencing Garden Regions by Counting Corners in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-12)
+_13 Dec 2024_
+
+My Advent of Code 2024 Day 12 solution in TypeScript: flood fill each region, count perimeter edges for part 1, and count corners instead of sides for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 11: Counting Plutonian Pebbles by Value Instead of by Stone in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-11)
+_12 Dec 2024_
+
+My Advent of Code 2024 Day 11 solution in TypeScript: stones with the same number behave the same, so each blink maps a count per value to the next one.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 10: Counting Hiking Trails on a Topographic Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-10)
+_11 Dec 2024_
+
+My Advent of Code 2024 Day 10 solution in TypeScript: a stamped search per trailhead for reachable peaks, and a per-cell trail count filled in from height 9 down.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 9: Compacting a Disk With Two Pointers and Min-Heaps in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-9)
+_10 Dec 2024_
+
+My Advent of Code 2024 Day 9 solution in TypeScript: two pointers to move single blocks, then one min-heap of gap positions per gap length to move whole files.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 8: Antinodes on a Grid of Antennas in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-8)
+_9 Dec 2024_
+
+My Advent of Code 2024 Day 8 solution in TypeScript: group antennas by frequency, reflect each pair for part 1, and walk the full line between them for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 7: Solving Bridge Equations Backwards in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-7)
+_8 Dec 2024_
+
+My Advent of Code 2024 Day 7 solution in TypeScript: work from the test value back to the first number, undoing +, * and || only when the arithmetic allows it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 6: Trapping a Patrolling Guard in a Loop in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-6)
+_7 Dec 2024_
+
+My Advent of Code 2024 Day 6 solution in TypeScript: walk the guard once, then try an obstruction on each cell of her route, restarting from just before she first reaches it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 5: Sorting Print Queue Updates With the Rules as a Comparator in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-5)
+_6 Dec 2024_
+
+My Advent of Code 2024 Day 5 solution in TypeScript: turn the page-ordering rules into a sort comparator, then compare each update with its sorted copy.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 4: A Word Search for XMAS in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-4)
+_5 Dec 2024_
+
+My Advent of Code 2024 Day 4 solution in TypeScript: anchor part 1 on every X and walk eight directions, anchor part 2 on every A and check both diagonals.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 3: Pulling mul Instructions Out of Corrupted Memory in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-3)
+_4 Dec 2024_
+
+My Advent of Code 2024 Day 3 solution in TypeScript: one regex with matchAll finds every mul, do and don't, and a single flag handles part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 2: Checking Reactor Reports by Skipping a Level in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-2)
+_3 Dec 2024_
+
+My Advent of Code 2024 Day 2 solution in TypeScript: one safety check that can skip an index, run once per level for the Problem Dampener.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2024 Day 1: Sorting Two Lists of Location IDs in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2024/day-1)
+_2 Dec 2024_
+
+My Advent of Code 2024 Day 1 solution in TypeScript: sort both columns to pair them up, then count the right column in a Map for the similarity score.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [From Coding Challenges to Real-World Skills: Rethinking the Modern Interview Process](https://www.fbritoferreira.com/blog/rethinking-tech-interviews)
 _8 Sept 2024_
 
@@ -479,12 +752,1587 @@ _8 Sept 2024_
 
 **Tags:** tech-hiring, interviews, software-engineering, career, web-development
 
+### [Advent of Code 2023 Day 25: Finding a Three-Wire Cut with Max Flow in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-25)
+_26 Dec 2023_
+
+My Advent of Code 2023 Day 25 solution in TypeScript: fix one component, run a unit-capacity max flow to each other component until one comes out at exactly 3, and read the group off the residual graph.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 24: Hailstones, Cross Products and BigInt Fractions in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-24)
+_25 Dec 2023_
+
+My Advent of Code 2023 Day 24 solution in TypeScript: 2D line intersections for part 1, and for part 2 a cross-product identity that turns the rock throw into six linear equations, solved exactly with BigInt fractions.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 23: Longest Path over a Compressed Junction Graph in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-23)
+_24 Dec 2023_
+
+My Advent of Code 2023 Day 23 solution in TypeScript: collapse the trail corridors into weighted edges between 36 junctions, then brute-force the longest path with one pruning rule at the exit.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 22: Settling Sand Bricks with a Height Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-22)
+_23 Dec 2023_
+
+My Advent of Code 2023 Day 22 solution in TypeScript: drop bricks lowest first onto a per-column height map that also records who supports whom, then count chain reactions in settled order.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 21: Parity and a Quadratic for an Infinite Garden in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-21)
+_22 Dec 2023_
+
+My Advent of Code 2023 Day 21 solution in TypeScript: count plots by shortest distance and parity, then fit a quadratic through three BFS counts on the tiled map to reach 26,501,365 steps.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 20: Simulating Pulses and Reading the Circuit in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-20)
+_21 Dec 2023_
+
+My Advent of Code 2023 Day 20 solution in TypeScript: a queue-based pulse simulation for part 1, and for part 2 a look at what feeds rx, timing each input of its conjunction and taking the LCM.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 19: Sending Boxes of Ranges Through Workflows in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-19)
+_20 Dec 2023_
+
+My Advent of Code 2023 Day 19 solution in TypeScript: run each part through the workflows for part 1, then send a four-dimensional box of ranges through them for part 2, splitting it at every rule.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 18: Lagoon Area with Shoelace and Pick Again in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-18)
+_19 Dec 2023_
+
+My Advent of Code 2023 Day 18 solution in TypeScript: the same shoelace and Pick's theorem pair as day 10, this time adding the boundary back in, so part 2's huge distances cost nothing extra.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 17: Dijkstra Where Each Move Is a Straight Run in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-17)
+_18 Dec 2023_
+
+My Advent of Code 2023 Day 17 solution in TypeScript: treat a whole straight run as one move, so the state is just (block, axis), and run Dijkstra with a small binary heap.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 16: Tracing Light Beams with Run Stamps in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-16)
+_17 Dec 2023_
+
+My Advent of Code 2023 Day 16 solution in TypeScript: a search over (tile, direction) states, with a run number stamped into reused arrays so the 440 part 2 runs never clear anything.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 15: A Hash Map Built on JavaScript's Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-15)
+_16 Dec 2023_
+
+My Advent of Code 2023 Day 15 solution in TypeScript: a four-line HASH function, and 256 Maps whose insertion order behaves exactly like lenses in a box.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 14: A Billion Spin Cycles and a Loop in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-14)
+_15 Dec 2023_
+
+My Advent of Code 2023 Day 14 solution in TypeScript: one tilt function plus a rotation covers all four directions, and remembering past grids skips most of a billion cycles.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 13: Mirrors with an Allowed Number of Differences in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-13)
+_14 Dec 2023_
+
+My Advent of Code 2023 Day 13 solution in TypeScript: find the line where mirrored cells differ in exactly k places, with k = 0 for part 1 and k = 1 for the smudge in part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 12: Counting Spring Arrangements with Dynamic Programming in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-12)
+_13 Dec 2023_
+
+My Advent of Code 2023 Day 12 solution in TypeScript: a bottom-up table over (position, groups placed) that counts arrangements without ever listing them.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 11: Expanding Galaxies One Axis at a Time in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-11)
+_12 Dec 2023_
+
+My Advent of Code 2023 Day 11 solution in TypeScript: split the Manhattan distance into rows and columns, expand each axis with a lookup, and sum all pairwise gaps in one pass over sorted coordinates.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 10: The Shoelace Formula and Pick's Theorem in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-10)
+_11 Dec 2023_
+
+My Advent of Code 2023 Day 10 solution in TypeScript: walk the pipe loop once, take half its length for part 1, and count enclosed tiles with the shoelace formula and Pick's theorem.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 9: Extrapolating with Difference Rows in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-9)
+_10 Dec 2023_
+
+My Advent of Code 2023 Day 9 solution in TypeScript: the next value is the sum of the last element of every difference row, and part 2 is part 1 on the reversed sequence.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 8: Ghost Paths and the Least Common Multiple in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-8)
+_9 Dec 2023_
+
+My Advent of Code 2023 Day 8 solution in TypeScript: walk each ghost to its first Z node, check that the loop repeats evenly, and combine the loop lengths with an LCM.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 7: Ranking Camel Cards with One Sort Key in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-7)
+_8 Dec 2023_
+
+My Advent of Code 2023 Day 7 solution in TypeScript: turn each hand into a single number, using the sum of squared group sizes for the hand type and base 13 for the cards.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 6: Boat Races as a Quadratic in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-6)
+_7 Dec 2023_
+
+My Advent of Code 2023 Day 6 solution in TypeScript: solve the quadratic for the winning hold times, then nudge the rounded roots so ties don't count.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 5: Pushing Whole Ranges Through the Almanac in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-5)
+_6 Dec 2023_
+
+My Advent of Code 2023 Day 5 solution in TypeScript: map ranges instead of seeds, splitting each range where it crosses a map entry's edges.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 4: Counting Scratchcard Copies in One Pass in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-4)
+_5 Dec 2023_
+
+My Advent of Code 2023 Day 4 solution in TypeScript: count matches with a Set, then push each card's copy count forward to the cards it wins.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 3: Looking Around Each Number in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-3)
+_4 Dec 2023_
+
+My Advent of Code 2023 Day 3 solution in TypeScript: find each number with a regex, scan the ring of cells around it once, and record which gears it touches.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 2: Keeping the Largest Cube Count in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-2)
+_3 Dec 2023_
+
+My Advent of Code 2023 Day 2 solution in TypeScript: reduce each game to its largest red, green and blue counts, and both parts fall out of that.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2023 Day 1: Overlapping Digit Words in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-1)
+_2 Dec 2023_
+
+My Advent of Code 2023 Day 1 solution in TypeScript: a lookahead regex that finds every digit and digit word, including the ones that share letters.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 25: Balanced Base 5 SNAFU Numbers in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-25)
+_26 Dec 2022_
+
+My Advent of Code 2022 Day 25 solution in TypeScript: decode SNAFU as ordinary base 5 with digits from -2 to 2, add the numbers up, and encode the sum back by shifting each remainder by 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 24: BFS Through Moving Blizzards in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-24)
+_25 Dec 2022_
+
+My Advent of Code 2022 Day 24 solution in TypeScript: work out whether a cell has a blizzard at minute t with four lookups into the starting map, and expand the set of reachable cells one minute at a time.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 23: Spreading Elves on an Unbounded Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-23)
+_24 Dec 2022_
+
+My Advent of Code 2022 Day 23 solution in TypeScript: pack each elf's position into one integer, keep them in a Set, and run the two-phase propose-then-move rounds until nobody moves.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 22: Folding a Cube Net With 3D Vectors in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-22)
+_23 Dec 2022_
+
+My Advent of Code 2022 Day 22 solution in TypeScript: instead of hard-coding which cube edges join, give every face of the net a 3D orientation and let vector arithmetic work out where each step off an edge lands.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 21: Solving for an Unknown by Undoing Operations in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-21)
+_22 Dec 2022_
+
+My Advent of Code 2022 Day 21 solution in TypeScript: evaluate the expression tree recursively for part 1, then walk from root down to humn and invert one operation per step for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 20: Mixing a Circular List With Duplicates in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-20)
+_21 Dec 2022_
+
+My Advent of Code 2022 Day 20 solution in TypeScript: shuffle original indices instead of values so duplicates stay distinct, and wrap each move modulo n - 1.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 19: Pruning a Robot-Building Search in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-19)
+_20 Dec 2022_
+
+My Advent of Code 2022 Day 19 solution in TypeScript: a depth-first search over which robot to build next, skipping straight to the minute it's affordable, with robot caps and an optimistic geode bound to cut branches.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 18: Surface Area of a Lava Droplet With a Flood Fill in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-18)
+_19 Dec 2022_
+
+My Advent of Code 2022 Day 18 solution in TypeScript: count open cube faces for part 1, then flood the air from outside a padded box and count the faces the flood touches for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 17: Falling Rocks as Bitmasks and a Trillion-Rock Cycle in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-17)
+_18 Dec 2022_
+
+My Advent of Code 2022 Day 17 solution in TypeScript: rows of the chamber are 7-bit masks so collisions are a bitwise AND, and part 2 spots the repeating state and skips ahead by whole cycles.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 16: Valves, Bitmasks and an Elephant in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-16)
+_17 Dec 2022_
+
+My Advent of Code 2022 Day 16 solution in TypeScript: shrink the tunnels to the 15 valves that matter, record the best pressure for every set of opened valves, and pair two disjoint sets for the elephant.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 15: Merging Intervals and Intersecting Diamond Edges in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-15)
+_16 Dec 2022_
+
+My Advent of Code 2022 Day 15 solution in TypeScript: merge each sensor's span on one row for part 1, and for part 2 only test the points where the lines just outside two sensor diamonds cross.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 14: Falling Sand With a Path Stack in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-14)
+_15 Dec 2022_
+
+My Advent of Code 2022 Day 14 solution in TypeScript: simulate sand on a flat byte grid, and start each new grain where the last one left off instead of from the source.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 13: Comparing Nested Packets Without Sorting in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-13)
+_14 Dec 2022_
+
+My Advent of Code 2022 Day 13 solution in TypeScript: parse packets with JSON.parse, compare them with one recursive function, and find the divider positions by counting instead of sorting.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 12: One Backwards BFS for Both Parts in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-12)
+_13 Dec 2022_
+
+My Advent of Code 2022 Day 12 solution in TypeScript: run breadth-first search from the summit downhill instead of from the start uphill, and both answers become lookups in one distance array.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 11: Keeping Worry Levels Small With a Modulus in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-11)
+_12 Dec 2022_
+
+My Advent of Code 2022 Day 11 solution in TypeScript: simulate the monkeys directly, and for part 2 reduce every worry level modulo the product of the divisibility tests so it never leaves safe integer range.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 10: A Two-Instruction CPU and a CRT Screen in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-10)
+_11 Dec 2022_
+
+My Advent of Code 2022 Day 10 solution in TypeScript: expand the program into the register's value during every cycle, then both parts are array lookups, and the screen's letters are read with a glyph table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 9: Simulating a Ten-Knot Rope in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-9)
+_10 Dec 2022_
+
+My Advent of Code 2022 Day 9 solution in TypeScript: each knot follows the one ahead by a step of sign(dx), sign(dy), and one ten-knot rope answers both parts in a single pass.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 8: Tree Visibility and Scenic Scores in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-8)
+_9 Dec 2022_
+
+My Advent of Code 2022 Day 8 solution in TypeScript: from every tree, walk outwards in all four directions once, and get both visibility and the scenic score out of the same walk.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 7: Directory Sizes From a Terminal Log in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-7)
+_8 Dec 2022_
+
+My Advent of Code 2022 Day 7 solution in TypeScript: skip building a tree, track the current path as a list and add each file's size to every directory on it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 6: A Sliding Window of Distinct Characters in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-6)
+_7 Dec 2022_
+
+My Advent of Code 2022 Day 6 solution in TypeScript: one pass over the signal with a map of where each letter was last seen, so the window start jumps past any repeat.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 5: Parsing an ASCII Drawing of Crate Stacks in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-5)
+_6 Dec 2022_
+
+My Advent of Code 2022 Day 5 solution in TypeScript: read the crate stacks out of a text drawing by column position, then move crates with splice, reversing them for part 1 only.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 4: Range Containment and Overlap in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-4)
+_5 Dec 2022_
+
+My Advent of Code 2022 Day 4 solution in TypeScript: pull four numbers out of each line with a regex and answer both parts with two interval comparisons.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 3: Rucksacks as BigInt Bitsets in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-3)
+_4 Dec 2022_
+
+My Advent of Code 2022 Day 3 solution in TypeScript: turn each rucksack into a 52-bit set of item priorities, AND the sets together, and read the shared item off the highest bit.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 2: Rock Paper Scissors with Modular Arithmetic in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-2)
+_3 Dec 2022_
+
+My Advent of Code 2022 Day 2 solution in TypeScript: number the shapes 0 to 2 and both parts become one line of mod 3 arithmetic, no lookup table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2022 Day 1: Summing Calorie Groups in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2022/day-1)
+_2 Dec 2022_
+
+My Advent of Code 2022 Day 1 solution in TypeScript: split the input on blank lines, sum each group, sort once and read both answers off the top.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [GraphQL as an Aggregation Layer: Architecture Patterns from Sky TV's Streaming Platform](https://www.fbritoferreira.com/blog/supper-club-graphql-as-an-aggregation-layer-with-filipe-ferreira-of-sky-tv)
 _28 Oct 2022_
 
 How we used GraphQL as a Backend for Frontends at Sky TV, consolidating 12 microservices into a single API. 99.9% uptime, 50% faster responses, and 83% less code across territories. Originally discussed on the Syntax.fm podcast.
 
 **Tags:** graphql, architecture, streaming, node-js, typescript, backend
+
+### [Advent of Code 2021 Day 25: Simulating Sea Cucumber Herds in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-25)
+_26 Dec 2021_
+
+My Advent of Code 2021 Day 25 solution in TypeScript: move each herd from a snapshot of the grid so every cucumber in it moves at once, and stop on the first step where nothing moves.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 24: Reverse-Engineering the MONAD Program in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-24)
+_25 Dec 2021_
+
+My Advent of Code 2021 Day 24 solution in TypeScript: read the MONAD program as a base-26 stack, pair up its push and pop blocks, pick each pair's digits directly, and confirm with a real ALU.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 23: Sorting Amphipods with Dijkstra over String States in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-23)
+_24 Dec 2021_
+
+My Advent of Code 2021 Day 23 solution in TypeScript: Dijkstra over burrow states encoded as strings, with move generation that follows the puzzle's rules and sends amphipods straight home when it can.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 22: Counting Reactor Cubes with Signed Cuboids in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-22)
+_23 Dec 2021_
+
+My Advent of Code 2021 Day 22 solution in TypeScript: keep a list of positive and negative cuboids so overlaps cancel out, and add up signed volumes instead of tracking individual cubes.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 21: Counting Dirac Dice Universes with Memoisation in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-21)
+_22 Dec 2021_
+
+My Advent of Code 2021 Day 21 solution in TypeScript: a direct simulation for the deterministic die, then a memoised recursion over game states that branches seven ways per turn instead of 27.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 20: Enhancing an Infinite Image with a Blinking Background in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-20)
+_21 Dec 2021_
+
+My Advent of Code 2021 Day 20 solution in TypeScript: grow the image by one pixel per side each step and track the infinite background as a single value, because the real input makes it flash on and off.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 19: Aligning Scanners with Rotations, Offset Votes and Distance Fingerprints in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-19)
+_20 Dec 2021_
+
+My Advent of Code 2021 Day 19 solution in TypeScript: place scanners one by one from scanner 0 by trying 24 rotations and voting on offsets, with pairwise distance fingerprints to skip pairs that can't overlap.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 18: Snailfish Numbers as a Flat List of Leaves in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-18)
+_19 Dec 2021_
+
+My Advent of Code 2021 Day 18 solution in TypeScript: store each snailfish number as a flat list of (value, depth) leaves, so explode and split become splices on an array instead of tree surgery.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 17: Brute-Forcing Probe Launches Within Tight Bounds in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-17)
+_18 Dec 2021_
+
+My Advent of Code 2021 Day 17 solution in TypeScript: simulate every launch velocity that could possibly hit the target, with the bounds worked out from how the probe falls back through zero.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 16: A Recursive Packet Decoder over a Bit String in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-16)
+_17 Dec 2021_
+
+My Advent of Code 2021 Day 16 solution in TypeScript: expand the hex into a string of bits, read it with one cursor and a recursive packet function, and evaluate with BigInt.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 15: Dijkstra with a Bucket Queue in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-15)
+_16 Dec 2021_
+
+My Advent of Code 2021 Day 15 solution in TypeScript: Dijkstra's shortest path where the priority queue is an array of buckets indexed by total risk, and the 5x tiled map is computed on the fly.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 14: Counting Polymer Pairs Instead of Building Strings in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-14)
+_15 Dec 2021_
+
+My Advent of Code 2021 Day 14 solution in TypeScript: track how many times each adjacent pair appears, split pairs on insertion, and count letters from the pairs' first characters.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 13: Folding Dots and Reading Letters in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-13)
+_14 Dec 2021_
+
+My Advent of Code 2021 Day 13 solution in TypeScript: fold each dot with k - |v - k|, merge duplicates with a Set, and read the final letters from a small glyph table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 12: Counting Cave Paths with a Bitmask and Memo in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-12)
+_13 Dec 2021_
+
+My Advent of Code 2021 Day 12 solution in TypeScript: count paths by recursion over (cave, visited small caves as a bitmask, spare revisit left), memoised so shared tails are counted once.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 11: Chain Reactions of Flashing Octopuses in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-11)
+_12 Dec 2021_
+
+My Advent of Code 2021 Day 11 solution in TypeScript: a stack of octopuses that just reached 10, so every flash cascades once per step, and one loop that answers both parts.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 10: Matching Brackets with a Stack in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-10)
+_11 Dec 2021_
+
+My Advent of Code 2021 Day 10 solution in TypeScript: one stack per line finds the first bad closer, and whatever is left on it scores the completion.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 9: Low Points and Flood-Filled Basins in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-9)
+_10 Dec 2021_
+
+My Advent of Code 2021 Day 9 solution in TypeScript: treat everything off the map as a 9, then flood fill each region walled in by 9s with an explicit stack.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 8: Decoding Scrambled Seven-Segment Digits in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-8)
+_9 Dec 2021_
+
+My Advent of Code 2021 Day 8 solution in TypeScript: identify each scrambled digit by its segment count and how many segments it shares with 1 and 4, with no wire-mapping search.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 7: Lining Up Crabs with the Median and Mean in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-7)
+_8 Dec 2021_
+
+My Advent of Code 2021 Day 7 solution in TypeScript: the median minimises linear fuel, and the triangular fuel cost is minimised next to the mean.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 6: Counting Lanternfish by Timer in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-6)
+_7 Dec 2021_
+
+My Advent of Code 2021 Day 6 solution in TypeScript: stop tracking individual fish and keep nine counters, one per timer value, rotated once a day.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 5: Overlapping Vent Lines on a Flat Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-5)
+_6 Dec 2021_
+
+My Advent of Code 2021 Day 5 solution in TypeScript: walk every vent line with a sign-based step onto a typed-array grid and count cells as they hit two.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 4: Bingo Without Playing It in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-4)
+_5 Dec 2021_
+
+My Advent of Code 2021 Day 4 solution in TypeScript: work out when each bingo board wins from the draw order, then sort the boards by that.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 3: Counting Bits and Filtering Ratings in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-3)
+_4 Dec 2021_
+
+My Advent of Code 2021 Day 3 solution in TypeScript: count ones per bit position, get epsilon by flipping gamma, and filter both ratings with one function.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 2: Steering a Submarine in One Pass in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-2)
+_3 Dec 2021_
+
+My Advent of Code 2021 Day 2 solution in TypeScript: one loop over the commands, because part 1's depth turns out to be part 2's aim.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2021 Day 1: Counting Depth Increases in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2021/day-1)
+_2 Dec 2021_
+
+My Advent of Code 2021 Day 1 solution in TypeScript: count depth increases, and compare values three apart instead of summing sliding windows.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 25: Breaking a Diffie-Hellman Handshake in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-25)
+_26 Dec 2020_
+
+My Advent of Code 2020 Day 25 solution in TypeScript: find the card's loop size by multiplying by 7 until the public key appears, then one modular exponentiation for the encryption key.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 24: Hex Grid Tiles and Another Game of Life in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-24)
+_25 Dec 2020_
+
+My Advent of Code 2020 Day 24 solution in TypeScript: axial coordinates turn the hex grid into two numbers per tile, and part 2 reuses day 17's count-from-the-live-cells approach with six neighbours.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 23: Ten Million Cup Moves with a Linked List in an Array in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-23)
+_24 Dec 2020_
+
+My Advent of Code 2020 Day 23 solution in TypeScript: store the circle of cups as next[label] in an Int32Array, so each move is a few array writes and ten million moves over a million cups take a fraction of a second.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 22: Recursive Combat and a Sub-Game Shortcut in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-22)
+_23 Dec 2020_
+
+My Advent of Code 2020 Day 22 solution in TypeScript: simulate the card game with arrays as queues, detect repeated positions with a Set of string keys, and skip any sub-game that player 1 can't lose.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 21: Narrowing Down Allergens with Set Intersection in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-21)
+_22 Dec 2020_
+
+My Advent of Code 2020 Day 21 solution in TypeScript: intersect the ingredient lists of every food that names an allergen, then pin down allergens one at a time, the same elimination as day 16.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 20: Assembling a Jigsaw and Finding Sea Monsters in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-20)
+_21 Dec 2020_
+
+My Advent of Code 2020 Day 20 solution in TypeScript: index tile edges in a direction-free form to find the corners, assemble the image greedily from one corner, then scan all eight orientations for sea monsters.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 19: Matching Recursive Grammar Rules in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-19)
+_20 Dec 2020_
+
+My Advent of Code 2020 Day 19 solution in TypeScript: a matcher that returns every position a rule could end at, which handles the looping rules in part 2 with no changes to the matcher.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 18: Changing Operator Precedence with Shunting-Yard in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-18)
+_19 Dec 2020_
+
+My Advent of Code 2020 Day 18 solution in TypeScript: a two-stack shunting-yard evaluator where the only difference between the parts is a one-line precedence function.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 17: Game of Life in Three and Four Dimensions in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-17)
+_18 Dec 2020_
+
+My Advent of Code 2020 Day 17 solution in TypeScript: store only the active cubes in a Set of coordinate strings, count neighbours from the active side, and let one function handle any number of dimensions.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 16: Working Out Ticket Fields by Elimination in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-16)
+_17 Dec 2020_
+
+My Advent of Code 2020 Day 16 solution in TypeScript: throw out tickets with impossible values, list the fields each column could be, then repeatedly lock in the column with only one option left.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 15: Thirty Million Turns of the Memory Game in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-15)
+_16 Dec 2020_
+
+My Advent of Code 2020 Day 15 solution in TypeScript: simulate the memory game with an Int32Array of last-seen turns instead of a Map, which is what makes 30 million turns practical.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 14: 36-Bit Masks and Floating Addresses in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-14)
+_15 Dec 2020_
+
+My Advent of Code 2020 Day 14 solution in TypeScript: turn each mask into BigInt bit patterns, apply them to values in part 1 and to addresses in part 2, where every X doubles the number of writes.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 13: Lining Up Buses with the Chinese Remainder Theorem in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-13)
+_14 Dec 2020_
+
+My Advent of Code 2020 Day 13 solution in TypeScript: a modulo for the next bus, then a sieve that adds one bus at a time and steps by the product of the IDs so far, in BigInt.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 12: Steering a Ship with One Direction Vector in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-12)
+_13 Dec 2020_
+
+My Advent of Code 2020 Day 12 solution in TypeScript: treat the ship's heading and the waypoint as the same vector, so both parts run through one function that rotates by swapping coordinates.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 11: A Seating Cellular Automaton in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-11)
+_12 Dec 2020_
+
+My Advent of Code 2020 Day 11 solution in TypeScript: precompute which seats each seat can see, then run the fill-and-empty rules over a byte array until nothing changes.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 10: Counting Adapter Chains with Dynamic Programming in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-10)
+_11 Dec 2020_
+
+My Advent of Code 2020 Day 10 solution in TypeScript: sort the adapters, count the gaps for part 1, and count arrangements in one pass where each adapter's ways are the sum of the three values below it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 9: Breaking XMAS with a Sliding Window in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-9)
+_10 Dec 2020_
+
+My Advent of Code 2020 Day 9 solution in TypeScript: day 1's two-sum check over a moving window of 25 numbers, then a two-pointer sliding window to find the run that adds up to the bad number.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 8: Fixing a Looping Boot Program in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-8)
+_9 Dec 2020_
+
+My Advent of Code 2020 Day 8 solution in TypeScript: a three-instruction interpreter that stops on the first repeated instruction, and a brute-force flip of every jmp and nop for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 7: Recursing Through Nested Bags in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-7)
+_8 Dec 2020_
+
+My Advent of Code 2020 Day 7 solution in TypeScript: parse the bag rules into a Map, then answer both parts with a small recursive function each, one memoised and one not.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 6: Union and Intersection of Customs Answers in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-6)
+_7 Dec 2020_
+
+My Advent of Code 2020 Day 6 solution in TypeScript: a Set of every letter in a group for part 1, then keep only the letters every person has for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 5: Boarding Passes Are Binary Numbers in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-5)
+_6 Dec 2020_
+
+My Advent of Code 2020 Day 5 solution in TypeScript: swap the letters for 0s and 1s, parse the seat ID as one 10-bit number, and find the gap in the sorted list.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 4: Validating Passports with a Table of Rules in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-4)
+_5 Dec 2020_
+
+My Advent of Code 2020 Day 4 solution in TypeScript: split on blank lines, load each passport into a Map, and check every field against a table of small validator functions.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 3: Counting Trees on a Wrapping Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-3)
+_4 Dec 2020_
+
+My Advent of Code 2020 Day 3 solution in TypeScript: walk the map one slope at a time and use the remainder operator instead of repeating the map to the right.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 2: Checking Password Policies in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-2)
+_3 Dec 2020_
+
+My Advent of Code 2020 Day 2 solution in TypeScript: one regex per line, a letter count for part 1 and a boolean XOR for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2020 Day 1: Finding Pairs and Triples That Sum to 2020 in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2020/day-1)
+_2 Dec 2020_
+
+My Advent of Code 2020 Day 1 solution in TypeScript: put the entries in a Set so the last number of each pair or triple is a lookup instead of another loop.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 25: Playing an Intcode Text Adventure Automatically in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-25)
+_26 Dec 2019_
+
+My Advent of Code 2019 Day 25 solution in TypeScript: explore the ship depth-first while picking up every safe item, then try item combinations at the checkpoint in Gray-code order, one take or drop per attempt.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 24: Recursive Game of Life Grids in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-24)
+_25 Dec 2019_
+
+My Advent of Code 2019 Day 24 solution in TypeScript: biodiversity doubles as a 25-bit key for spotting a repeat, and part 2 keeps bugs in a Set of level and cell, with one neighbour function that crosses levels.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 23: A Network of 50 Intcode Computers in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-23)
+_24 Dec 2019_
+
+My Advent of Code 2019 Day 23 solution in TypeScript: step 50 pausable Intcode machines in rounds, route their packets through plain arrays, and call the network idle when a full round moves nothing.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 22: Shuffling Cards with Modular Arithmetic in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-22)
+_23 Dec 2019_
+
+My Advent of Code 2019 Day 22 solution in TypeScript: every shuffle is a linear map mod the deck size, so the whole sequence collapses to one, repeats with fast exponentiation, and inverts with Fermat's little theorem in BigInt.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 21: Writing Springscript for a Jumping Droid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-21)
+_22 Dec 2019_
+
+My Advent of Code 2019 Day 21 solution in TypeScript: a six-line springscript that jumps when a hole is coming and the landing is safe, plus four lines for part 2 so the droid never lands somewhere it can't leave.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 20: Portals and Recursive Levels in a Donut Maze in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-20)
+_21 Dec 2019_
+
+My Advent of Code 2019 Day 20 solution in TypeScript: find portal labels next to open tiles, then breadth-first search over tile and level, where inner portals go down a level and outer ones go up.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 19: Fitting a Square in a Tractor Beam in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-19)
+_20 Dec 2019_
+
+My Advent of Code 2019 Day 19 solution in TypeScript: query the Intcode drone point by point, then follow the beam's left edge downwards and test one opposite corner per row.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 18: Keys, Doors and Dijkstra over Bitmasks in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-18)
+_19 Dec 2019_
+
+My Advent of Code 2019 Day 18 solution in TypeScript: precompute key-to-key distances with the doors on each path, then run Dijkstra over robot positions and a bitmask of keys held.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 17: Compressing a Robot's Route into Three Functions in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-17)
+_18 Dec 2019_
+
+My Advent of Code 2019 Day 17 solution in TypeScript: read the scaffold from Intcode's ASCII output, trace the robot's one obvious route, and backtrack to split it into three functions that fit in 20 characters.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 16: Prefix Sums and a Suffix-Sum Shortcut for FFT in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-16)
+_17 Dec 2019_
+
+My Advent of Code 2019 Day 16 solution in TypeScript: prefix sums turn each output digit into a few range sums, and in the back half of the signal every phase is a running suffix sum mod 10.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 15: Mapping a Maze Through an Intcode Droid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-15)
+_16 Dec 2019_
+
+My Advent of Code 2019 Day 15 solution in TypeScript: explore the whole area with a backtracking depth-first search through the droid, then one breadth-first search from the oxygen system answers both parts.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 14: Reactions in Topological Order in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-14)
+_15 Dec 2019_
+
+My Advent of Code 2019 Day 14 solution in TypeScript: expand each chemical once, in topological order, so leftovers take care of themselves, then binary search the fuel for a trillion ore.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 13: Playing Intcode Breakout Without a Screen in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-13)
+_14 Dec 2019_
+
+My Advent of Code 2019 Day 13 solution in TypeScript: count block tiles from the first frame, then play the game by moving the paddle toward the ball's x until the program halts.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 12: Splitting Moon Orbits by Axis in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-12)
+_13 Dec 2019_
+
+My Advent of Code 2019 Day 12 solution in TypeScript: simulate each axis on its own, find when each one returns to its starting state, and combine the three periods with the lcm.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 11: An Intcode Painting Robot in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-11)
+_12 Dec 2019_
+
+My Advent of Code 2019 Day 11 solution in TypeScript: drive an Intcode robot over a Map of panels, turning with a two-line rotation, then render and read the registration letters.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 10: Lines of Sight and a Rotating Laser in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-10)
+_11 Dec 2019_
+
+My Advent of Code 2019 Day 10 solution in TypeScript: reduce each direction by its gcd to count lines of sight, then group asteroids by angle and sweep the laser round the groups.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 9: Relative Mode and Growing Memory for Intcode in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-9)
+_10 Dec 2019_
+
+My Advent of Code 2019 Day 9 solution in TypeScript: finish the Intcode computer with a relative base, memory that grows on demand, and a check that plain numbers are big enough.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 8: Decoding a Layered Image in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-8)
+_9 Dec 2019_
+
+My Advent of Code 2019 Day 8 solution in TypeScript: slice the digits into layers, find the first non-transparent pixel at each position, and read the letters with a small glyph table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 7: Chaining Paused Intcode Machines in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-7)
+_8 Dec 2019_
+
+My Advent of Code 2019 Day 7 solution in TypeScript: try every phase permutation, with Intcode machines that pause when they need input so one loop handles both the chain and the feedback loop.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 6: Walking an Orbit Tree in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-6)
+_7 Dec 2019_
+
+My Advent of Code 2019 Day 6 solution in TypeScript: store each object's parent in a Map, sum every object's depth for part 1, and meet at the first common ancestor for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 5: Parameter Modes and Jumps for Intcode in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-5)
+_6 Dec 2019_
+
+My Advent of Code 2019 Day 5 solution in TypeScript: extend the Intcode computer with input, output, parameter modes, jumps and comparisons by resolving every parameter to an address first.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 4: Counting Passwords by Digit Counts in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-4)
+_5 Dec 2019_
+
+My Advent of Code 2019 Day 4 solution in TypeScript: because the digits never decrease, the adjacency rules turn into plain digit counts, checked for every number in the range.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 3: Crossing Wires on a Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-3)
+_4 Dec 2019_
+
+My Advent of Code 2019 Day 3 solution in TypeScript: record every cell the first wire visits with its step count, then walk the second wire and check each cell against that map.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 2: The First Intcode Computer in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-2)
+_3 Dec 2019_
+
+My Advent of Code 2019 Day 2 solution in TypeScript: a small Intcode interpreter with add, multiply and halt, then a brute-force search over 10,000 noun and verb pairs.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2019 Day 1: Fuel That Needs Its Own Fuel in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2019/day-1)
+_2 Dec 2019_
+
+My Advent of Code 2019 Day 1 solution in TypeScript: one fuel formula, applied once for part 1 and in a loop until it hits zero for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 25: Counting 4D Constellations with Union-Find in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-25)
+_26 Dec 2018_
+
+My Advent of Code 2018 Day 25 solution in TypeScript: join every pair of 4D points within distance 3 with a union-find, then count the roots.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 24: Simulating an Immune System Battle in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-24)
+_25 Dec 2018_
+
+My Advent of Code 2018 Day 24 solution in TypeScript: a two-phase battle simulation with careful sort orders, a stalemate check, and a linear search for the smallest boost that saves the reindeer.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 23: Octree Search for the Best Nanobot Spot in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-23)
+_24 Dec 2018_
+
+My Advent of Code 2018 Day 23 solution in TypeScript: a best-first search over shrinking 3D boxes, where each box's bot count is an upper bound for every point inside it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 22: Dijkstra Over Position and Tool in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-22)
+_23 Dec 2018_
+
+My Advent of Code 2018 Day 22 solution in TypeScript: build the cave's erosion levels row by row, then run Dijkstra with a binary heap over states that pair a position with the tool in hand.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 21: Rewriting a Device Hash Loop in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-21)
+_22 Dec 2018_
+
+My Advent of Code 2018 Day 21 solution in TypeScript: decompile the device program into a 24-bit hash loop, rerun it directly, and stop at the first value that repeats.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 20: Mapping Rooms from a Regex in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-20)
+_21 Dec 2018_
+
+My Advent of Code 2018 Day 20 solution in TypeScript: walk the route regex one character at a time with a stack of branch points, recording each room's door distance in a Map.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 19: Reverse Engineering a Divisor Sum in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-19)
+_20 Dec 2018_
+
+My Advent of Code 2018 Day 19 solution in TypeScript: run the device program with a bound instruction pointer, read what it computes, and replace its slow loop with a direct divisor sum.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 18: Finding the Cycle in a Lumber Automaton in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-18)
+_19 Dec 2018_
+
+My Advent of Code 2018 Day 18 solution in TypeScript: run a Game of Life style automaton, key every state in a Map, and skip ahead a billion minutes once one repeats.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 17: Simulating Falling and Settling Water in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-17)
+_18 Dec 2018_
+
+My Advent of Code 2018 Day 17 solution in TypeScript: water falls until it hits something, spreads both ways, settles if both sides are walled, and spills otherwise, driven by an explicit stack.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 16: Deducing Opcodes from Samples in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-16)
+_17 Dec 2018_
+
+My Advent of Code 2018 Day 16 solution in TypeScript: test every sample against all 16 opcodes, intersect the candidates per opcode number, and pin them down one at a time.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 15: Elves vs Goblins Combat with Two BFS Passes in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-15)
+_16 Dec 2018_
+
+My Advent of Code 2018 Day 15 solution in TypeScript: a turn-based combat simulation where row-major cell indexes give reading order for free, and two breadth-first searches pick each move.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 14: A Growing Recipe Scoreboard in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-14)
+_15 Dec 2018_
+
+My Advent of Code 2018 Day 14 solution in TypeScript: one preallocated Uint8Array as the scoreboard, and a suffix check after every digit so part 2 can't skip past its match.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 13: Simulating Mine Cart Crashes in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-13)
+_14 Dec 2018_
+
+My Advent of Code 2018 Day 13 solution in TypeScript: move carts one at a time in reading order, turn them with a direction vector, and check for crashes after every single move rather than every tick.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 12: Extrapolating a Plant Automaton in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-12)
+_13 Dec 2018_
+
+My Advent of Code 2018 Day 12 solution in TypeScript: simulate a one-dimensional cellular automaton as a trimmed string until the pattern only slides, then extrapolate to 50 billion generations.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 11: Best Square Sums with a Summed-Area Table in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-11)
+_12 Dec 2018_
+
+My Advent of Code 2018 Day 11 solution in TypeScript: a summed-area table turns any square's total into four lookups, so checking every size from 1 to 300 is cheap.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 10: Finding a Message in Moving Points in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-10)
+_11 Dec 2018_
+
+My Advent of Code 2018 Day 10 solution in TypeScript: step the points forward until their bounding box stops shrinking, then read the letters with a small glyph table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 9: A Marble Circle as a Linked List in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-9)
+_10 Dec 2018_
+
+My Advent of Code 2018 Day 9 solution in TypeScript: a doubly linked circle stored in two Int32Arrays, so part 2's hundredfold-larger game takes milliseconds instead of minutes.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 8: Parsing a Flattened Tree with Recursion in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-8)
+_9 Dec 2018_
+
+My Advent of Code 2018 Day 8 solution in TypeScript: one recursive function reads the tree off a flat list of numbers, summing metadata for part 1 and returning each node's value for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 7: Ordering Steps and Scheduling Workers in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-7)
+_8 Dec 2018_
+
+My Advent of Code 2018 Day 7 solution in TypeScript: a topological sort that breaks ties alphabetically, then the same ready list driving a simulation of five workers.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 6: Manhattan Distance Areas in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-6)
+_7 Dec 2018_
+
+My Advent of Code 2018 Day 6 solution in TypeScript: one scan of the bounding box finds each coordinate's closest cells, rules out the infinite areas at the edge, and counts the safe region in the same loop.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 5: Reacting a Polymer with a Stack in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-5)
+_6 Dec 2018_
+
+My Advent of Code 2018 Day 5 solution in TypeScript: a stack reacts the whole polymer in one pass, and part 2 reuses part 1's result instead of starting from the raw input.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 4: Sorting a Guard Sleep Log in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-4)
+_5 Dec 2018_
+
+My Advent of Code 2018 Day 4 solution in TypeScript: sort the log as plain strings, tally each guard's sleep into a 60-slot array, and pick guards by total and by peak.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 3: Overlapping Fabric Claims on a Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-3)
+_4 Dec 2018_
+
+My Advent of Code 2018 Day 3 solution in TypeScript: paint every claim onto a 1000 by 1000 typed array, count the cells claimed twice, then find the claim that only ever touches cells of its own.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 2: Letter Counts and Near-Identical Box IDs in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-2)
+_3 Dec 2018_
+
+My Advent of Code 2018 Day 2 solution in TypeScript: a per-ID letter count for the checksum and a pairwise comparison to find the two IDs one letter apart.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2018 Day 1: Summing Frequency Changes in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2018/day-1)
+_2 Dec 2018_
+
+My Advent of Code 2018 Day 1 solution in TypeScript: a reduce for the final frequency and a Set that loops over the list until a frequency repeats.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 25: Parsing and Running a Turing Machine in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-25)
+_26 Dec 2017_
+
+My Advent of Code 2017 Day 25 solution in TypeScript: pull the Turing machine's rules out of the English blueprint with a few regexes, then run it on a tape stored as a Set of the positions holding a 1.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 24: Building the Strongest Bridge in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-24)
+_25 Dec 2017_
+
+My Advent of Code 2017 Day 24 solution in TypeScript: a depth-first search over unused components that tracks the strongest bridge and the strongest of the longest bridges in the same pass.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 23: Reading Assembly to Count Composites in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-23)
+_24 Dec 2017_
+
+My Advent of Code 2017 Day 23 solution in TypeScript: interpret the program for part 1, then work out by hand that it counts composite numbers, read its bounds by running only the setup, and count them directly.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 22: A Virus Carrier on an Infinite Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-22)
+_23 Dec 2017_
+
+My Advent of Code 2017 Day 22 solution in TypeScript: four node states in a cycle so both parts share one loop, coordinates packed into a single number for the Map key, and ten million bursts for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 21: Fractal Art with Rotated Rules in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-21)
+_22 Dec 2017_
+
+My Advent of Code 2017 Day 21 solution in TypeScript: store every rotation and flip of each rule up front so matching is one Map lookup, then grow the grid block by block for 5 and 18 iterations.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 20: Particle Swarm Collisions in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-20)
+_21 Dec 2017_
+
+My Advent of Code 2017 Day 20 solution in TypeScript: rank particles by acceleration, then velocity, then position for the long-run closest, and simulate collisions until 100 ticks pass with none.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 19: Following a Routing Diagram in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-19)
+_20 Dec 2017_
+
+My Advent of Code 2017 Day 19 solution in TypeScript: walk the ASCII diagram one character at a time, turning only at + by checking which side has track, and collect letters and steps on the way.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 18: Two Programs Talking Through Queues in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-18)
+_19 Dec 2017_
+
+My Advent of Code 2017 Day 18 solution in TypeScript: a small assembly interpreter for part 1, and a Cpu class that runs until it blocks on an empty queue so two copies can take turns until both are stuck.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 17: A Spinlock Without the Buffer in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-17)
+_18 Dec 2017_
+
+My Advent of Code 2017 Day 17 solution in TypeScript: build the circular buffer with splice for 2,017 inserts, then notice 0 never moves and track only what lands next to it for 50 million.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 16: A Billion Dances by Finding the Cycle in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-16)
+_17 Dec 2017_
+
+My Advent of Code 2017 Day 16 solution in TypeScript: run the dance until the line of programs comes back to the start, then use the cycle length to jump straight to the billionth dance.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 15: Dueling Generators Without BigInt in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-15)
+_16 Dec 2017_
+
+My Advent of Code 2017 Day 15 solution in TypeScript: two multiplicative generators run tens of millions of times with plain numbers, since every product fits exactly in a double, and a mask compares the low 16 bits.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 14: Knot Hashes as a Disk Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-14)
+_15 Dec 2017_
+
+My Advent of Code 2017 Day 14 solution in TypeScript: reuse the day 10 knot hash to build a 128 by 128 bit grid, then count regions by deleting each one from a Set of used squares.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 13: Firewall Scanners as a Modulo Check in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-13)
+_14 Dec 2017_
+
+My Advent of Code 2017 Day 13 solution in TypeScript: a scanner of range r is at the top every 2(r - 1) picoseconds, so no simulation is needed, and part 2 tries delays until none of the layers catches the packet.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 12: Counting Connected Groups in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-12)
+_13 Dec 2017_
+
+My Advent of Code 2017 Day 12 solution in TypeScript: an iterative flood fill from program 0, then the same fill from every unvisited program to count the groups.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 11: Hex Grid Distance with Axial Coordinates in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-11)
+_12 Dec 2017_
+
+My Advent of Code 2017 Day 11 solution in TypeScript: track the path in axial hex coordinates, where the distance to the origin is (|q| + |r| + |q + r|) / 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 10: Implementing the Knot Hash in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-10)
+_11 Dec 2017_
+
+My Advent of Code 2017 Day 10 solution in TypeScript: reverse spans of a circular list in place with modular index swaps, then build the full 64-round knot hash in a shared module.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 9: A One-Pass Stream Parser in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-9)
+_10 Dec 2017_
+
+My Advent of Code 2017 Day 9 solution in TypeScript: a single loop with a depth counter and one garbage flag scores nested groups and counts garbage characters at the same time.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 8: Conditional Register Instructions in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-8)
+_9 Dec 2017_
+
+My Advent of Code 2017 Day 8 solution in TypeScript: a lookup table of comparison functions, a Map of registers that default to zero, and a running maximum for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 7: Balancing a Tower of Programs in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-7)
+_8 Dec 2017_
+
+My Advent of Code 2017 Day 7 solution in TypeScript: the root is the one name nobody holds, and the wrong weight is found by stepping into the odd tower out until its children balance.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 6: Finding a Cycle in Memory Banks in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-6)
+_7 Dec 2017_
+
+My Advent of Code 2017 Day 6 solution in TypeScript: simulate the redistribution and record the step each state was first seen in a Map, so the loop length falls out of the same lookup.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 5: Self-Modifying Jumps in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-5)
+_6 Dec 2017_
+
+My Advent of Code 2017 Day 5 solution in TypeScript: simulate the jump list in an Int32Array, with one flag switching the offset rule for part 2's tens of millions of steps.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 4: Duplicate Words and Anagrams in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-4)
+_5 Dec 2017_
+
+My Advent of Code 2017 Day 4 solution in TypeScript: compare a Set's size with the word count, and sort each word's letters to turn the anagram check into the same duplicate check.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 3: Walking a Spiral with a Generator in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-3)
+_4 Dec 2017_
+
+My Advent of Code 2017 Day 3 solution in TypeScript: a generator that walks the square spiral coordinate by coordinate, used once for a Manhattan distance and once to fill in neighbor sums.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 2: Spreadsheet Checksums in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-2)
+_3 Dec 2017_
+
+My Advent of Code 2017 Day 2 solution in TypeScript: Math.max and Math.min per row for part 1, and a pairwise scan for the one exact division in part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2017 Day 1: A Circular Digit Captcha in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2017/day-1)
+_2 Dec 2017_
+
+My Advent of Code 2017 Day 1 solution in TypeScript: one function that compares each digit with the one a fixed offset ahead, wrapping around with modulo.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 25: Finding a Clock Signal in Assembunny in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-25)
+_26 Dec 2016_
+
+My Advent of Code 2016 Day 25 solution in TypeScript: add an out instruction with a callback that can stop the program, then try values of a until the first 100 outputs alternate 0 and 1.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 24: A Small Travelling Salesman Through Air Ducts in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-24)
+_25 Dec 2016_
+
+My Advent of Code 2016 Day 24 solution in TypeScript: one BFS from each numbered spot to get pairwise distances, then try every visiting order, with and without returning to the start.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 23: Self-Modifying Assembunny with tgl in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-23)
+_24 Dec 2016_
+
+My Advent of Code 2016 Day 23 solution in TypeScript: add a tgl instruction to the day 12 interpreter, copy the program per run because it rewrites itself, and lean on the addition shortcut for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 22: A Storage Grid That Is Really a Sliding Puzzle in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-22)
+_23 Dec 2016_
+
+My Advent of Code 2016 Day 22 solution in TypeScript: count viable pairs directly, then treat the grid as a sliding puzzle with one hole, a BFS to bring the hole to the goal data, and a fixed five moves per step after that.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 21: Unscrambling a Password by Brute Force in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-21)
+_22 Dec 2016_
+
+My Advent of Code 2016 Day 21 solution in TypeScript: implement the six scramble operations once, and for part 2 scramble every permutation of eight letters until one matches.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 20: Merging Blocked IP Ranges in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-20)
+_21 Dec 2016_
+
+My Advent of Code 2016 Day 20 solution in TypeScript: sort the blocked ranges by start and sweep once, tracking the first address not yet covered to find both the lowest gap and the total.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 19: The Josephus Problem in Closed Form in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-19)
+_20 Dec 2016_
+
+My Advent of Code 2016 Day 19 solution in TypeScript: closed-form answers for both elf circles, one based on powers of 2 and one on powers of 3, checked against a brute-force simulation.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 18: Trap Rows as a One-Dimensional Automaton in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-18)
+_19 Dec 2016_
+
+My Advent of Code 2016 Day 18 solution in TypeScript: reduce the four trap rules to left XOR right, then generate rows one at a time and count safe tiles as they go.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 17: Shortest and Longest Paths Through Hashed Doors in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-17)
+_18 Dec 2016_
+
+My Advent of Code 2016 Day 17 solution in TypeScript: a layer-by-layer search where the path is the state, so the first arrival is the shortest path and the last one is the longest.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 16: Dragon Curve Data and Checksums with Typed Arrays in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-16)
+_17 Dec 2016_
+
+My Advent of Code 2016 Day 16 solution in TypeScript: grow the dragon curve data in a Uint8Array instead of a string, then halve it pair by pair until the checksum has odd length.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 15: Lining Up Spinning Discs with a Sieve in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-15)
+_16 Dec 2016_
+
+My Advent of Code 2016 Day 15 solution in TypeScript: satisfy one disc at a time and step by the product of the sizes so far, a sieve-style take on the Chinese remainder theorem.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 14: One-Time Pad Keys with Cached MD5 Hashes in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-14)
+_15 Dec 2016_
+
+My Advent of Code 2016 Day 14 solution in TypeScript: find triples, look ahead 1000 hashes for a matching run of five, and cache every hash so key stretching only costs once per index.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 13: BFS Through a Maze Made of Bit Counts in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-13)
+_14 Dec 2016_
+
+My Advent of Code 2016 Day 13 solution in TypeScript: compute walls on demand from a formula and its bit parity, and run one breadth-first search that answers both parts.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 12: An Assembunny Interpreter in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-12)
+_13 Dec 2016_
+
+My Advent of Code 2016 Day 12 solution in TypeScript: a four-register interpreter for the assembunny language, with one peephole rule that runs addition loops in a single step.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 11: BFS Over Interchangeable Generator Pairs in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-11)
+_12 Dec 2016_
+
+My Advent of Code 2016 Day 11 solution in TypeScript: a breadth-first search over elevator states, made small by treating every generator and chip pair as interchangeable.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 10: Simulating Chip-Passing Bots in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-10)
+_11 Dec 2016_
+
+My Advent of Code 2016 Day 10 solution in TypeScript: keep each bot's chips in a Map, sweep for bots holding two chips until nothing moves, and note which bot compares the two watched values.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 9: Counting a Decompressed Length Without Decompressing in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-9)
+_10 Dec 2016_
+
+My Advent of Code 2016 Day 9 solution in TypeScript: walk the compressed text, multiply each marker's span by its repeat count, and recurse into the span for part 2 instead of building the string.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 8: Rotating Pixels on a Tiny Screen in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-8)
+_9 Dec 2016_
+
+My Advent of Code 2016 Day 8 solution in TypeScript: simulate the 50 by 6 screen with boolean arrays, rotate rows and columns with a modulo, and read the letters back with a glyph table.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 7: ABBA Patterns with a Backreference Regex in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-7)
+_8 Dec 2016_
+
+My Advent of Code 2016 Day 7 solution in TypeScript: split each address into inside and outside parts, find ABBAs with a regex lookahead, and scan for ABAs by hand so overlapping ones aren't missed.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 6: Column-wise Letter Counts in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-6)
+_7 Dec 2016_
+
+My Advent of Code 2016 Day 6 solution in TypeScript: count the letters in each column, sort once, and read the most common letter for part 1 and the least common for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 5: Mining MD5 Hashes for a Door Password in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-5)
+_6 Dec 2016_
+
+My Advent of Code 2016 Day 5 solution in TypeScript: hash the door ID with an increasing index using Node's crypto module, and fill both passwords from the same pass.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 4: Room Checksums and a Caesar Cipher in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-4)
+_5 Dec 2016_
+
+My Advent of Code 2016 Day 4 solution in TypeScript: rebuild each room's checksum with a letter count and a two-key sort, then shift the real names back to find the North Pole storage.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 3: Valid Triangles by Row and Column in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-3)
+_4 Dec 2016_
+
+My Advent of Code 2016 Day 3 solution in TypeScript: sort each triple so one comparison checks the triangle inequality, then read the same numbers down columns for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 2: Keypads as Arrays of Strings in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-2)
+_3 Dec 2016_
+
+My Advent of Code 2016 Day 2 solution in TypeScript: draw each keypad as an array of strings, pad the gaps with spaces, and only move when the next key exists.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2016 Day 1: Walking a Taxicab Grid in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2016/day-1)
+_2 Dec 2016_
+
+My Advent of Code 2016 Day 1 solution in TypeScript: turn a direction vector left or right, walk one block at a time, and keep a Set of every corner visited.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 25: Jumping Ahead with Modular Exponentiation in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-25)
+_26 Dec 2015_
+
+My Advent of Code 2015 Day 25 solution in TypeScript: turn the row and column into a position along the diagonals, then reach that code directly with square-and-multiply instead of generating every code before it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 24: Balancing Sleigh Packages in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-24)
+_25 Dec 2015_
+
+My Advent of Code 2015 Day 24 solution in TypeScript: search group sizes from smallest up, take the lowest product at the first size that reaches the target weight, and check the assumption about the rest separately.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 23: A Two-Register Virtual Machine in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-23)
+_24 Dec 2015_
+
+My Advent of Code 2015 Day 23 solution in TypeScript: a twenty-line interpreter for six instructions, where the only traps are relative jumps and what jio means.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 22: Dijkstra over Wizard Duel States in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-22)
+_23 Dec 2015_
+
+My Advent of Code 2015 Day 22 solution in TypeScript: treat every point in the fight as a state, order them by mana spent with a binary heap, and the first win popped is the cheapest.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 21: Shopping for an RPG Boss Fight in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-21)
+_22 Dec 2015_
+
+My Advent of Code 2015 Day 21 solution in TypeScript: try all 660 loadouts from the shop, and decide each fight by counting turns instead of simulating it.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 20: Summing Divisors with a Sieve in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-20)
+_21 Dec 2015_
+
+My Advent of Code 2015 Day 20 solution in TypeScript: instead of factoring each house number, let every elf walk its own multiples through one big typed array.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 19: Reducing a Molecule Backwards in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-19)
+_20 Dec 2015_
+
+My Advent of Code 2015 Day 19 solution in TypeScript: a Set of one-step results for part 1, and a randomised greedy search that undoes replacements back to e for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 18: Game of Life on a Grid of Lights in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-18)
+_19 Dec 2015_
+
+My Advent of Code 2015 Day 18 solution in TypeScript: Conway's Game of Life with map building each new grid from the old one, optional chaining for the edges, and the corners forced on for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 17: Container Combinations with Bitmasks in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-17)
+_18 Dec 2015_
+
+My Advent of Code 2015 Day 17 solution in TypeScript: every subset of 20 containers is a 20-bit number, so a loop to a million checks them all and groups the hits by container count.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 16: Finding Aunt Sue with Partial Matches in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-16)
+_17 Dec 2015_
+
+My Advent of Code 2015 Day 16 solution in TypeScript: check each Sue's known properties against the reading, treating missing ones as unknown and four of them as ranges in part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 15: Splitting 100 Teaspoons Every Way in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-15)
+_16 Dec 2015_
+
+My Advent of Code 2015 Day 15 solution in TypeScript: a recursive search over every way to split 100 teaspoons between the ingredients, scoring both parts in the same pass.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 14: Racing Reindeer with a Closed-Form Distance in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-14)
+_15 Dec 2015_
+
+My Advent of Code 2015 Day 14 solution in TypeScript: work out any reindeer's distance at any second with one formula, then score the leaders second by second.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 13: Seating a Round Table by Permutation in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-13)
+_14 Dec 2015_
+
+My Advent of Code 2015 Day 13 solution in TypeScript: fix one guest's seat, try every order for the rest, and add yourself as a guest with zero happiness for part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 12: Summing Numbers in a JSON Tree in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-12)
+_13 Dec 2015_
+
+My Advent of Code 2015 Day 12 solution in TypeScript: JSON.parse the document and walk it recursively, skipping any object with a red value in part 2.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 11: Incrementing Passwords in Base 26 in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-11)
+_12 Dec 2015_
+
+My Advent of Code 2015 Day 11 solution in TypeScript: count up through passwords like a base-26 odometer and test each one against three rules, one of them a regex with a negative lookahead.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 10: Look-and-Say with a Regex Replace in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-10)
+_11 Dec 2015_
+
+My Advent of Code 2015 Day 10 solution in TypeScript: one regex replace per round of look-and-say, run 50 times, reading off the length at 40 on the way.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 9: Shortest and Longest Routes by Brute Force in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-9)
+_10 Dec 2015_
+
+My Advent of Code 2015 Day 9 solution in TypeScript: a small travelling salesman problem, solved by trying all 40,320 orderings with a generator.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 8: Counting Escaped Characters in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-8)
+_9 Dec 2015_
+
+My Advent of Code 2015 Day 8 solution in TypeScript: one regex replace to decode each string literal, and a character count instead of actually encoding them.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 7: Evaluating a Wire Circuit with Memoised Recursion in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-7)
+_8 Dec 2015_
+
+My Advent of Code 2015 Day 7 solution in TypeScript: store each wire's gate, evaluate lazily from wire a with a cache, and mask every result to 16 bits.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 6: A Million Lights in Typed Arrays in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-6)
+_7 Dec 2015_
+
+My Advent of Code 2015 Day 6 solution in TypeScript: two flat typed arrays for a 1000 by 1000 grid, updated cell by cell for every instruction.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 5: Naughty or Nice Strings with Regex in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-5)
+_6 Dec 2015_
+
+My Advent of Code 2015 Day 5 solution in TypeScript: each rule is one regular expression, and backreferences handle the doubled letters and repeated pairs.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 4: Mining MD5 Hashes in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-4)
+_5 Dec 2015_
+
+My Advent of Code 2015 Day 4 solution in TypeScript: brute-force MD5 with Node's crypto module, and start part 2's search where part 1 stopped.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 3: Counting Visited Houses with a Set in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-3)
+_4 Dec 2015_
+
+My Advent of Code 2015 Day 3 solution in TypeScript: walk the grid, store each house as a string key in a Set, and hand the moves out round-robin for Robo-Santa.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 2: Wrapping Paper and Ribbon in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-2)
+_3 Dec 2015_
+
+My Advent of Code 2015 Day 2 solution in TypeScript: sort each box's dimensions once, and both the paper and the ribbon formulas fall out of the two smallest sides.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
+### [Advent of Code 2015 Day 1: Counting Parentheses in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2015/day-1)
+_2 Dec 2015_
+
+My Advent of Code 2015 Day 1 solution in TypeScript: one pass over the parentheses, tracking the floor and the first step into the basement.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
 
 
 ---
