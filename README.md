@@ -212,7 +212,7 @@ _[University of Texas at Austin, McCombs School of Business](https://onlineexece
 
 **Location:** Austin, Texas, United States
 
-**Relevant Coursework:** Machine Learning • Natural Language Processing • Generative AI • AI Agents
+**Relevant Coursework:** Python Foundations • Machine Learning • Advanced Machine Learning • Neural Networks • Natural Language Processing with Generative AI • Computer Vision • Model Deployment
 
 [Verify](https://la.utexas.edu/texasexeced/digitalVerification.html?key=lprnhazl) • [Certificate](https://cdn.fbritoferreira.com/courses/lprnhazl.jpg) • [Grade sheet](https://cdn.fbritoferreira.com/courses/WXSHLOPA.pdf) • [LinkedIn](https://www.linkedin.com/school/the-red-mccombs-school-of-business/)
 
@@ -222,6 +222,21 @@ _[West Thames College](https://www.wlc.ac.uk) · 2013 – 2015_
 **Field:** Information Technology
 
 **Location:** London, United Kingdom
+
+
+---
+
+## Open Source
+
+### Maintainer, [Sorry Cypress Helm chart](https://github.com/sorry-cypress/charts/issues/194)
+_Jan 2023 – Nov 2023_
+
+Maintained the Kubernetes Helm chart for Sorry Cypress at the invitation of the project's creator. Reviewed and merged all 37 pull requests accepted in that period, 17 of them from 12 other contributors, across 17 releases.
+
+### Contributor, [Vitest, DefinitelyTyped, Oak and seven other projects](https://github.com/search?q=author%3Afbritoferreira+is%3Apr+is%3Amerged+-user%3Afbritoferreira+-org%3Aoxidarr+-org%3ASCLElections&type=pullrequests)
+_2016 – 2026_
+
+21 pull requests merged by the maintainers of 10 open-source projects.
 
 
 ---
