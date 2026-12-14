@@ -347,6 +347,13 @@ Two years on from my post on the decline of Western game development: 2026 layof
 
 **Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
 
+### [Advent of Code 2026 Day 12: Shortest Path Through a Recursive Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-12)
+_13 Dec 2026_
+
+My Advent of Code 2026 Day 12 solution in TypeScript: a shortest path across a map 19^10 cells wide, found by reducing every recursive block to a 4x4 table of door-to-door distances and building the tables bottom-up with Dijkstra.
+
+**Tags:** advent-of-code, typescript, algorithms, javascript
+
 ### [Advent of Code 2026 Day 10: Herding Robots with A* in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-10)
 _11 Dec 2026_
 
