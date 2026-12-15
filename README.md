@@ -347,6 +347,13 @@ Two years on from my post on the decline of Western game development: 2026 layof
 
 **Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
 
+### [What Public Data Shows About the N722BD Learjet Accident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/n722bd-learjet-accident)
+_15 Dec 2026_
+
+On 1 November 2026 a Learjet 60 descended from 35,000 ft into Palm Beach County, Florida, and nine people died. This post lines up the open ADS-B track, two weather radars, a satellite, a balloon sounding and the pilot reports. It states what each one shows, where they agree, and what none of them can say.
+
+**Tags:** aviation, ads-b, data-analysis, weather-radar, open-data
+
 ### [Advent of Code 2026 Day 12: Shortest Path Through a Recursive Map in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2026/day-12)
 _13 Dec 2026_
 
