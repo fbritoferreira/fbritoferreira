@@ -326,26 +326,12 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
-### [AI Is Squeezing Games From Both Ends](https://www.fbritoferreira.com/blog/ai-is-squeezing-games-from-both-ends)
-_1 Mar 2027_
+### [What Public Data Shows About the JFK Parallel Approach Incident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/jfk-parallel-approach-incident)
+_16 Dec 2026_
 
-AI is pushing up the price of RAM, GPUs and consoles, and changing how games get made. What it means for players, and why memory won't get cheaper in 2027.
+On 20 April 2026 two Embraer 175s on approach to JFK's parallel runways 31L and 31R came within about half a nautical mile, and both went around. Nobody was hurt. This post measures the event from open ADS-B data, then replays the recorded traffic through my air traffic control prototype's own rules to see what they raised, when, and what they got wrong.
 
-**Tags:** gaming-industry, ai, pc-hardware, memory-prices, gpu-prices
-
-### [You Don't Own the Games You Buy Anymore](https://www.fbritoferreira.com/blog/you-dont-own-the-games-you-buy)
-_8 Feb 2027_
-
-Sony will stop making PlayStation game discs in 2028, console prices went up again in 2026, and shut-down games stay dead. What players can still do about it.
-
-**Tags:** gaming-industry, digital-ownership, stop-killing-games, playstation, consumer-rights
-
-### [Two Years Later: The Decline of Western Game Dev Got Worse](https://www.fbritoferreira.com/blog/decline-of-western-game-development-two-years-later)
-_18 Jan 2027_
-
-Two years on from my post on the decline of Western game development: 2026 layoffs beat 2025, Bluepoint and BioWare closed, and creative leads keep leaving.
-
-**Tags:** gaming-industry, software-engineering, management, talent-retention, game-development
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About the N722BD Learjet Accident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/n722bd-learjet-accident)
 _15 Dec 2026_
