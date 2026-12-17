@@ -326,6 +326,13 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 
 ## Writing & Publications
 
+### [What Public Data Shows About the Potomac Midair Collision](https://www.fbritoferreira.com/blog/what-public-data-shows-about/potomac-midair-collision)
+_17 Dec 2026_
+
+On 29 January 2025 a regional jet and an Army helicopter collided over the Potomac River near Washington and 67 people died. The NTSB has published its final report. This post checks the open ADS-B archive against that report, shows that one of the two aircraft is missing from the archive, and replays the recorded traffic through my air traffic control prototype to show what a tool built on public broadcasts could and could not have seen.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
+
 ### [What Public Data Shows About the JFK Parallel Approach Incident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/jfk-parallel-approach-incident)
 _16 Dec 2026_
 
