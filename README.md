@@ -57,7 +57,8 @@ Technical Leadership _(8y)_, Team Building _(8y)_, Mentoring _(3y)_
 
 ---
 
-## Work Experience
+<details>
+<summary><strong>Work Experience (4)</strong></summary>
 
 ### Senior Front-End Engineer
 _[Property Finder](https://www.propertyfinder.ae/) | Jul 2025 – Sep 2026_
@@ -193,15 +194,21 @@ Joined as a software apprentice and was promoted to junior front-end engineer. B
   - Achieved 99.9% system uptime
 
 
+</details>
+
 ---
 
-## Professional Certificates
+<details>
+<summary><strong>Professional Certificates (1)</strong></summary>
 
 - **IBM AI Developer** _(June 2025)_ · Coursera via IBM (Credential: VAV59NDU8OFD) • [Verify](https://coursera.org/verify/professional-cert/VAV59NDU8OFD) • [PDF](https://cdn.fbritoferreira.com/courses/VAV59NDU8OFD.pdf)
 
+</details>
+
 ---
 
-## Education
+<details>
+<summary><strong>Education (2)</strong></summary>
 
 ### Post Graduate Program in AI & Machine Learning
 _[University of Texas at Austin, McCombs School of Business](https://onlineexeced.mccombs.utexas.edu/online-ai-machine-learning-course) · 2025 – 2026_
@@ -224,9 +231,12 @@ _[West Thames College](https://www.wlc.ac.uk) · 2013 – 2015_
 **Location:** London, United Kingdom
 
 
+</details>
+
 ---
 
-## Open Source
+<details>
+<summary><strong>Open Source (2)</strong></summary>
 
 ### Maintainer, [Sorry Cypress Helm chart](https://github.com/sorry-cypress/charts/issues/194)
 _Jan 2023 – Nov 2023_
@@ -239,9 +249,12 @@ _2016 – 2026_
 21 pull requests merged by the maintainers of 10 open-source projects.
 
 
+</details>
+
 ---
 
-## Featured Projects
+<details>
+<summary><strong>Featured Projects (11)</strong></summary>
 
 ### [Cambridge Analytica / SCL Group](https://www.fbritoferreira.com/projects/cambridge-analytica/)
 
@@ -310,9 +323,12 @@ Technical lead for Syphon, a data visualization platform powering the 2016 Trump
 **Tech:** D3.js, React, Node.js, Facebook Ads, Google Ads
 
 
+</details>
+
 ---
 
-## Research & Whitepapers
+<details>
+<summary><strong>Research & Whitepapers (1)</strong></summary>
 
 ### [A Multi-Detector Decision-Support Architecture for Air Traffic Control](https://www.fbritoferreira.com/research/atc-decision-support/)
 _whitepaper · Aug 2026_
@@ -322,9 +338,19 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 [PDF](https://www.fbritoferreira.com/research/atc-decision-support.pdf) • [Page](https://www.fbritoferreira.com/research/atc-decision-support/)
 
 
+</details>
+
 ---
 
-## Writing & Publications
+<details>
+<summary><strong>Writing & Publications (291)</strong></summary>
+
+### [What Public Data Shows About the LaGuardia Rejected Takeoff](https://www.fbritoferreira.com/blog/what-public-data-shows-about/laguardia-rejected-takeoff)
+_18 Dec 2026_
+
+Just after midnight on 6 May 2025 a Republic Airways jet began its takeoff on runway 13 at LaGuardia while a United 737 was still taxiing on the same runway, and stopped. Nobody was reported seriously hurt. This post measures the event from the open ADS-B archive: where each aircraft was, how fast, how far apart, and where the record runs out.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About the Potomac Midair Collision](https://www.fbritoferreira.com/blog/what-public-data-shows-about/potomac-midair-collision)
 _17 Dec 2026_
@@ -2356,6 +2382,8 @@ My Advent of Code 2015 Day 1 solution in TypeScript: one pass over the parenthes
 
 **Tags:** advent-of-code, typescript, algorithms, javascript
 
+
+</details>
 
 ---
 
