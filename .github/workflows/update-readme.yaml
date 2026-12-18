@@ -18,7 +18,7 @@ jobs:
       - name: Fetch Markdown content
         id: fetch_markdown
         run: |
-          curl -s https://www.fbritoferreira.com/cv/markdown -o README.md
+          curl -sf https://www.fbritoferreira.com/cv/github -o README.md
 
       - name: Commit and push changes
         run: |
