@@ -343,7 +343,14 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (291)</strong></summary>
+<summary><strong>Writing & Publications (292)</strong></summary>
+
+### [What Public Data Shows About Voepass Flight 2283](https://www.fbritoferreira.com/blog/what-public-data-shows-about/voepass-2283)
+_19 Dec 2026_
+
+On 9 August 2024 an ATR 72 flying from Cascavel to São Paulo descended out of cruise in icing conditions and crashed at Vinhedo, killing all 62 people aboard. The open ADS-B archive holds only the last four minutes of the flight: 43 positions. This post shows what those 43 messages contain, including an airspeed the aircraft itself broadcast that matches the speeds in the investigators' report.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About the LaGuardia Rejected Takeoff](https://www.fbritoferreira.com/blog/what-public-data-shows-about/laguardia-rejected-takeoff)
 _18 Dec 2026_
