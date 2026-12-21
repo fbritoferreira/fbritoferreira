@@ -343,7 +343,14 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (292)</strong></summary>
+<summary><strong>Writing & Publications (293)</strong></summary>
+
+### [What Public Data Shows About the Philadelphia Learjet 55 Accident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/philadelphia-learjet-55)
+_20 Dec 2026_
+
+On 31 January 2025 a Learjet 55 on a medical flight crashed in Northeast Philadelphia about a minute after takeoff. Seven people died. The open ADS-B archive holds 30 messages from the flight, covering 35 seconds. This post sets them beside the NTSB preliminary report, and explains why the report's peak altitude and the altitude above sea level differ by about 200 ft.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About Voepass Flight 2283](https://www.fbritoferreira.com/blog/what-public-data-shows-about/voepass-2283)
 _19 Dec 2026_
