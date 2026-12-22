@@ -236,7 +236,17 @@ _[West Thames College](https://www.wlc.ac.uk) · 2013 – 2015_
 ---
 
 <details>
-<summary><strong>Open Source (2)</strong></summary>
+<summary><strong>Open Source (4)</strong></summary>
+
+### Creator, [Open GTA 6 Map](https://github.com/fbritoferreira/gta6)
+_Nov 2026 – present_
+
+Open-source, GPU-rendered map of GTA 6's Leonida with an open JSON dataset that gta.wiki syncs from on every deploy. 41 stars, 24 forks and merged pull requests from outside contributors in its first month.
+
+### Creator, [@fbritoferreira/strapi and the Strapi Terraform provider](https://github.com/fbritoferreira/strapi)
+_Nov 2025 – present_
+
+Typed TypeScript client for Strapi CMS v5 with atomic upsert, downloaded 14,508 times from npm in its first year, plus a Terraform provider that manages Strapi content as code.
 
 ### Maintainer, [Sorry Cypress Helm chart](https://github.com/sorry-cypress/charts/issues/194)
 _Jan 2023 – Nov 2023_
@@ -343,7 +353,21 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (293)</strong></summary>
+<summary><strong>Writing & Publications (295)</strong></summary>
+
+### [What Public Data Shows About Jeju Air Flight 2216](https://www.fbritoferreira.com/blog/what-public-data-shows-about/jeju-air-2216)
+_22 Dec 2026_
+
+On 29 December 2024 a Jeju Air Boeing 737-800 from Bangkok landed gear-up at Muan, South Korea, overran the runway and struck an embankment. 179 of the 181 people aboard died. The open ADS-B archive I use for this series has 70 minutes of the four and a half hour flight and nothing within 600 nautical miles of Muan. This post is about that absence.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
+
+### [What Public Data Shows About the LaGuardia Runway Collision](https://www.fbritoferreira.com/blog/what-public-data-shows-about/laguardia-runway-collision)
+_21 Dec 2026_
+
+On the night of 22 March 2026 a CRJ-900 landing on runway 4 at LaGuardia struck an airport fire truck that was crossing the runway. Two people died. The NTSB's preliminary report gives a second-by-second timeline. This post checks the open ADS-B archive against it: the aircraft's approach matches at every point the two share, the archive stops five seconds before the collision, and the fire truck was never in it.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About the Philadelphia Learjet 55 Accident](https://www.fbritoferreira.com/blog/what-public-data-shows-about/philadelphia-learjet-55)
 _20 Dec 2026_
