@@ -353,7 +353,14 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (295)</strong></summary>
+<summary><strong>Writing & Publications (296)</strong></summary>
+
+### [What Public Data Shows About the Haneda Runway Collision](https://www.fbritoferreira.com/blog/what-public-data-shows-about/haneda-runway-collision)
+_23 Dec 2026_
+
+On 2 January 2024 a Japan Airlines A350 landing at Tokyo Haneda struck a Japan Coast Guard aircraft that was on the runway. Five of the six people on the coast guard aircraft died; all 379 on the airliner got out. The open ADS-B archive follows the airliner down to 1,175 ft and stops, 112 seconds before the collision. This post shows that the cut-off is the archive's coverage floor at Haneda, not anything the aircraft did.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About Jeju Air Flight 2216](https://www.fbritoferreira.com/blog/what-public-data-shows-about/jeju-air-2216)
 _22 Dec 2026_
