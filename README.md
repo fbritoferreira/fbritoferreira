@@ -353,7 +353,14 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (296)</strong></summary>
+<summary><strong>Writing & Publications (297)</strong></summary>
+
+### [What Public Data Shows About Air India 171 and UPS 2976](https://www.fbritoferreira.com/blog/what-public-data-shows-about/air-india-171-and-ups-2976)
+_24 Dec 2026_
+
+Two widebody aircraft crashed seconds after takeoff in 2025: an Air India 787 at Ahmedabad in June and a UPS MD-11 at Louisville in November. Neither takeoff is in the open ADS-B archive I use for this series. One airport had no coverage at all. The other had coverage down to the runway that same morning and still recorded nothing of the accident flight. This post documents both absences and what each one means.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About the Haneda Runway Collision](https://www.fbritoferreira.com/blog/what-public-data-shows-about/haneda-runway-collision)
 _23 Dec 2026_
