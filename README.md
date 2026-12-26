@@ -353,7 +353,14 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (297)</strong></summary>
+<summary><strong>Writing & Publications (298)</strong></summary>
+
+### [What Public Data Shows About Azerbaijan Airlines Flight 8243](https://www.fbritoferreira.com/blog/what-public-data-shows-about/azerbaijan-airlines-8243)
+_25 Dec 2026_
+
+On 25 December 2024 an Azerbaijan Airlines Embraer 190 flying from Baku to Grozny crashed near Aktau in Kazakhstan. Of the 67 people aboard, 38 died. The open ADS-B archive has no message from the aircraft on that day, and none from any aircraft near Aktau. This post shows where the archive did hear Azerbaijani aircraft, and what the investigators and a commercial tracker have published about the flight's position data.
+
+**Tags:** aviation, ads-b, data-analysis, air-traffic-control, open-data
 
 ### [What Public Data Shows About Air India 171 and UPS 2976](https://www.fbritoferreira.com/blog/what-public-data-shows-about/air-india-171-and-ups-2976)
 _24 Dec 2026_
