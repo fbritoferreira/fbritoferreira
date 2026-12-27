@@ -1,6 +1,6 @@
 # Filipe Brito Ferreira
 
-> AI product engineer, 11 years across streaming, marketplaces, and real estate at Sky, Roku, and Property Finder. Ships LLM features to production end to end: built Roku's AI support chat with multi-LLM routing over knowledge-base retrieval, and architected PF Scout, Property Finder's public AI property assistant, with token-by-token streaming. Brings the platform depth that keeps those features fast and reliable: led the front-end side of Sky's 12-territory app consolidation, engineered Roku's design system for the web platform, and owned the performance and SEO platform behind Property Finder's core website. Promoted twice at Sky; co-founded the GraphQL BFF as a two-engineer innovation project and grew it into a dedicated team; mentor to 5 engineers.
+> Senior software engineer, 11 years at Sky, Roku, and Property Finder, shipping LLM features to production on top of platform work: Roku's AI support chat and PF Scout, Property Finder's streaming AI property assistant. Led the front-end side of Sky's European app consolidation and co-founded its GraphQL BFF, growing it into a dedicated team. Promoted twice at Sky; mentor to 5 engineers.
 
 
 ---
@@ -44,11 +44,11 @@ Web Vitals _(6y)_, SEO Engineering _(1y)_, Web Performance _(8y)_
 
 **Backend:**
 
-Node.js _(11y)_, GraphQL & BFF _(8y)_, REST APIs _(11y)_, PostgreSQL _(11y)_, Redis _(8y)_
+Node.js _(11y)_, Python _(1y)_, GraphQL & BFF _(8y)_, REST APIs _(11y)_, PostgreSQL _(11y)_, Redis _(8y)_
 
 **Cloud & DevOps:**
 
-AWS _(11y)_, Cloudflare (Pages, Workers) _(4y)_, Docker _(11y)_, Kubernetes _(11y)_
+AWS _(11y)_, Cloudflare (Pages, Workers) _(4y)_, Docker _(11y)_, Kubernetes _(11y)_, Terraform _(11y)_
 
 **Leadership:**
 
@@ -72,10 +72,10 @@ Growth Engineering team at Property Finder, the largest real estate marketplace 
 
 **Responsibilities:**
 
-- Architected and shipped PF Scout v4, Property Finder's public AI property assistant: moved its response layer to Server-Sent Events for token-by-token streaming at a **500ms p95**, lifting lead conversion **10%**.
+- Architected and shipped PF Scout v4, Property Finder's public AI property assistant, streaming responses token by token over Server-Sent Events at a **500ms p95**; lead conversion rose **10%**.
 - Rebuilt the shared CMS content layer behind every SEO-critical page on the core website: deduplicated upstream CMS calls and served them from a Redis-backed cache, cutting page response times from **500ms to 5ms**.
 - Owned performance and SEO engineering across the core website: removed render-blocking resources, optimised images, added progressive loading; search page load time down **33%**, and organic share of voice reached company records at **52%** for rentals and **58%** for sales.
-- Owned user-generated content features (agent Q&A, property reviews) end to end: content pipeline, moderation system, and frontend.
+- Owned user-generated content (agent Q&A, property reviews) end to end: pipeline, moderation, and frontend.
 - Mentored **2** junior engineers and coordinated SEO initiatives with **5+** external stakeholders on third-party integrations.
 
 **Achievements:**
@@ -98,7 +98,7 @@ Built Roku's AI-powered customer support chat and the shared web frameworks and 
 
 **Responsibilities:**
 
-- Built the AI support chat front end and its integration with the vendor's platform, wiring multi-LLM routing (Claude, GPT-4) over knowledge-base retrieval; response times went from hours to seconds.
+- Led the front end and LLM integration of Roku's AI support chat, wiring multi-LLM routing (Claude, GPT-4) over knowledge-base retrieval; response times went from hours to seconds.
 - Reached **48%** containment on the chat, documented in the vendor's published case study; chat share of contacts rose from **30% to 43%** while phone fell from **70% to 57%**.
 - Led the engineering side of Roku's design system replatform, shipping component libraries across web, mobile, and TV for **5** business units.
 - Built shared web frameworks adopted by teams across **10+** device platforms, cutting new-feature development time **30%**.
@@ -133,7 +133,7 @@ Front-end engineer across five streaming products (Sky GO, NOW TV, NOW, Peacock 
 **Responsibilities:**
 
 - Led the FE side of the European consolidation, collapsing **12** territory apps into **2** unified platforms: **83%** less code to maintain.
-- Co-founded the GraphQL backend-for-frontend (BFF) layer as a two-engineer innovation project; built and owned it end to end at **99.9%** uptime, halving response times across **5** streaming products, and grew it into a team of **4** full-time engineers, a manager, a technical business analyst, and a returning engineer.
+- Co-founded the GraphQL backend-for-frontend (BFF) layer as a two-engineer innovation project; built and owned it end to end at **99.999%** uptime, halving response times across **5** streaming products, and grew it into a team of **4** full-time engineers, a manager, and a technical business analyst.
 - Set up CI/CD pipelines and FE tooling adopted by **5** teams, cutting deployment time **60%**.
 - Introduced performance budgets, error monitoring, and analytics across all **5** streaming platforms, giving every consolidation cutover a measurable definition of done.
 - Shipped Sky GO, NOW TV, NOW, Peacock TV, and Sky Showtime across web, desktop, and TV devices.
@@ -142,7 +142,7 @@ Front-end engineer across five streaming products (Sky GO, NOW TV, NOW, Peacock 
 
 - **Apple TV Launch Delivered NOW TV on the Apple TV platform ahead of schedule. _Metrics: Delivered ahead of schedule_
 - **European Consolidation Project Reduced 12 separate territory apps to 2 unified applications. _Metrics: 83% reduction in codebases, 60% faster feature deployment_
-- **GraphQL Middleware Co-founded the GraphQL BFF layer as a two-engineer innovation project; built it to 99.9% availability and grew it into a dedicated team of full-time engineers, a manager, and a technical business analyst. _Metrics: 99.9% uptime, 50% reduction in API response times_
+- **GraphQL Middleware Co-founded the GraphQL BFF layer as a two-engineer innovation project; built it to 99.999% availability and grew it into a dedicated team of full-time engineers, a manager, and a technical business analyst. _Metrics: 99.999% uptime, 50% reduction in API response times_
 
 **Projects:**
 
@@ -264,17 +264,11 @@ _2016 – 2026_
 ---
 
 <details>
-<summary><strong>Featured Projects (11)</strong></summary>
-
-### [Cambridge Analytica / SCL Group](https://www.fbritoferreira.com/projects/cambridge-analytica/)
-
-Sole web developer for 4 high-profile websites at Cambridge Analytica/SCL Group. Built the Pangea data platform (10M+ records/day), deployed AWS + K8s infrastructure with 99.9% uptime, and automated deployments (80% faster).
-
-**Tech:** React, Redux, Node.js, Express, Drupal, D3.js, Scala, AWS, Kubernetes
+<summary><strong>Featured Projects (8)</strong></summary>
 
 ### [NOW TV, Peacock TV and SkyShowtime](https://www.fbritoferreira.com/projects/nowtv/)
 
-Front end for Sky's streaming apps NOW TV, Peacock TV and SkyShowtime: rebuilt the Apple TV and Roku apps in React Native, slashed CI/CD from 25 hours to 1.5 hours, consolidated 12 European territory apps into 2 (83% less code), and built a GraphQL BFF with 99.9% uptime.
+Front end for Sky's streaming apps NOW TV, Peacock TV and SkyShowtime: rebuilt the Apple TV and Roku apps in React Native, slashed CI/CD from 25 hours to 1.5 hours, consolidated 12 European territory apps into 2 (83% less code), and built a GraphQL BFF with 99.999% uptime.
 
 **Tech:** React, React Native, Redux, Node.js, GraphQL, Apple TV, Roku
 
@@ -314,23 +308,11 @@ Built the Windows and Mac Sky Go streaming app with Electron and React. Single c
 
 **Tech:** Electron, React, Redux, Node.js, Akamai CDN
 
-### [Ted Cruz Campaign 2015](https://www.fbritoferreira.com/projects/ted-cruz-campaign/)
-
-Developer on SCL Group's data-driven campaign platform for Ted Cruz: OCEAN personality profiles for ~300 million people, automated phone calling tied to voter profiles, and nationwide ad targeting across social and traditional media. Helped deliver the Iowa caucus upset, where Cruz defeated Trump at 4-1 odds.
-
-**Tech:** D3.js, React, Node.js, PHP, Facebook Ads, Google Ads
-
 ### [The Hunt: Trophy and Achievement Tracker](https://www.fbritoferreira.com/projects/the-hunt-trophies/)
 
 Solo-built live tracker for PlayStation trophies and Xbox and Steam achievements, with stream overlays for OBS, a completion planner, leaderboards and Discord alerts, running on Cloudflare Workers and D1.
 
 **Tech:** TypeScript, Cloudflare Workers, D1, Better Auth, Satori, Rust
-
-### [Trump Campaign 2016](https://www.fbritoferreira.com/projects/trump-campaign/)
-
-Technical lead for Syphon, a data visualization platform powering the 2016 Trump campaign's media strategy across social and traditional channels: achieving $0.20 spent for every $1 spent by the opposition.
-
-**Tech:** D3.js, React, Node.js, Facebook Ads, Google Ads
 
 
 </details>
@@ -353,7 +335,7 @@ Eleven deterministic doctrinal detectors behind a predictive orchestrator, exerc
 ---
 
 <details>
-<summary><strong>Writing & Publications (298)</strong></summary>
+<summary><strong>Writing & Publications (296)</strong></summary>
 
 ### [What Public Data Shows About Azerbaijan Airlines Flight 8243](https://www.fbritoferreira.com/blog/what-public-data-shows-about/azerbaijan-airlines-8243)
 _25 Dec 2026_
@@ -533,7 +515,7 @@ axe reported 1 violation and 107 nodes it would not judge on my own site. The 10
 ### [Owning the BFF: What a Frontend Team Learns Running a GraphQL Layer](https://www.fbritoferreira.com/blog/owning-the-bff-what-a-frontend-team-learns-running-a-graphql-layer)
 _19 Sept 2026_
 
-At Sky the frontend team built and ran its own GraphQL BFF: response times halved at 99.9% uptime, and the failure modes were ours to fix. What ownership actually cost and what it bought.
+At Sky the frontend team built and ran its own GraphQL BFF: response times halved at 99.999% uptime, and the failure modes were ours to fix. What ownership actually cost and what it bought.
 
 **Tags:** graphql, bff, node-js, architecture, streaming, frontend-platform, retrospective
 
@@ -543,13 +525,6 @@ _12 Sept 2026_
 At Sky we merged twelve European territory apps into two platforms. Notes on what we unified, what we deliberately left alone, and the parts of the job that had nothing to do with code.
 
 **Tags:** frontend-platform, architecture, streaming, react, ci-cd, retrospective
-
-### [Cambridge Analytica: The Scandal Was Real. The Dataset Was Wrong.](https://www.fbritoferreira.com/blog/what-really-happened-at-cambridge-analytica)
-_9 Aug 2026_
-
-I was inside Cambridge Analytica in March 2018. The story everyone knows names the wrong dataset. The real engine is still legal and still running.
-
-**Tags:** cambridge-analytica, data, privacy, politics, psychographics
 
 ### [npm Can't Fix This From the Outside](https://www.fbritoferreira.com/blog/npm-cant-fix-this-from-the-outside)
 _14 Jun 2026_
@@ -851,13 +826,6 @@ _2 Dec 2024_
 My Advent of Code 2024 Day 1 solution in TypeScript: sort both columns to pair them up, then count the right column in a Map for the similarity score.
 
 **Tags:** advent-of-code, typescript, algorithms, javascript
-
-### [From Coding Challenges to Real-World Skills: Rethinking the Modern Interview Process](https://www.fbritoferreira.com/blog/rethinking-tech-interviews)
-_8 Sept 2024_
-
-‘After 250+ interviews across a decade as both interviewer and candidate, here is why LeetCode-style challenges fail to assess real-world engineering ability, and what companies should do instead.’
-
-**Tags:** tech-hiring, interviews, software-engineering, career, web-development
 
 ### [Advent of Code 2023 Day 25: Finding a Three-Wire Cut with Max Flow in TypeScript](https://www.fbritoferreira.com/blog/advent-of-code/2023/day-25)
 _26 Dec 2023_
@@ -1212,7 +1180,7 @@ My Advent of Code 2022 Day 1 solution in TypeScript: split the input on blank li
 ### [GraphQL as an Aggregation Layer: Architecture Patterns from Sky TV's Streaming Platform](https://www.fbritoferreira.com/blog/supper-club-graphql-as-an-aggregation-layer-with-filipe-ferreira-of-sky-tv)
 _28 Oct 2022_
 
-How we used GraphQL as a Backend for Frontends at Sky TV, consolidating 12 microservices into a single API. 99.9% uptime, 50% faster responses, and 83% less code across territories. Originally discussed on the Syntax.fm podcast.
+How we used GraphQL as a Backend for Frontends at Sky TV, consolidating 12 microservices into a single API. 99.999% uptime, 50% faster responses, and 83% less code across territories. Originally discussed on the Syntax.fm podcast.
 
 **Tags:** graphql, architecture, streaming, node-js, typescript, backend
 
