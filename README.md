@@ -1,6 +1,6 @@
 # Filipe Brito Ferreira
 
-> Senior software engineer, 11 years at Sky, Roku, and Property Finder, shipping LLM features to production on top of platform work: Roku's AI support chat and PF Scout, Property Finder's streaming AI property assistant. Led the front-end side of Sky's European app consolidation and co-founded its GraphQL BFF, growing it into a dedicated team. Promoted twice at Sky; mentor to 5 engineers.
+> Senior software engineer, 12 years at Sky, Roku, and Property Finder, shipping LLM features to production on top of platform work: Roku's AI support chat and PF Scout, Property Finder's streaming AI property assistant. Led the front-end side of Sky's European app consolidation and co-founded its GraphQL BFF, growing it into a dedicated team. Promoted twice at Sky; mentor to 5 engineers.
 
 
 ---
@@ -28,31 +28,31 @@
 
 **AI Product Engineering:**
 
-LLMs (GPT, Claude) _(3y)_, OpenAI & Anthropic APIs _(3y)_, Streaming LLM UX (SSE) _(1y)_, Multi-LLM Routing & Retrieval (RAG) _(3y)_, Chatbot Development _(3y)_
+LLMs (GPT, Claude) _(4y)_, OpenAI & Anthropic APIs _(4y)_, Streaming LLM UX (SSE) _(2y)_, Multi-LLM Routing & Retrieval (RAG) _(4y)_, Chatbot Development _(4y)_
 
 **Platform Engineering:**
 
-Design Systems _(3y)_, Monorepo Tooling (pnpm, Turborepo) _(2y)_, CI/CD (GitHub Actions, GitLab) _(11y)_, Testing (Jest, Vitest, RTL, Playwright) _(8y)_, Developer Experience & Tooling _(8y)_
+Design Systems _(4y)_, Monorepo Tooling (pnpm, Turborepo) _(3y)_, CI/CD (GitHub Actions, GitLab) _(12y)_, Testing (Jest, Vitest, RTL, Playwright) _(9y)_, Developer Experience & Tooling _(9y)_
 
 **Frontend:**
 
-React _(11y)_, TypeScript _(8y)_, JavaScript _(11y)_, Next.js _(2y)_, Tailwind CSS _(2y)_
+React _(12y)_, TypeScript _(9y)_, JavaScript _(12y)_, Next.js _(3y)_, Tailwind CSS _(3y)_
 
 **Performance & Quality:**
 
-Web Vitals _(6y)_, SEO Engineering _(1y)_, Web Performance _(8y)_
+Web Vitals _(7y)_, SEO Engineering _(2y)_, Web Performance _(9y)_
 
 **Backend:**
 
-Node.js _(11y)_, Python _(1y)_, GraphQL & BFF _(8y)_, REST APIs _(11y)_, PostgreSQL _(11y)_, Redis _(8y)_
+Node.js _(12y)_, Python _(2y)_, GraphQL & BFF _(9y)_, REST APIs _(12y)_, PostgreSQL _(12y)_, Redis _(9y)_
 
 **Cloud & DevOps:**
 
-AWS _(11y)_, Cloudflare (Pages, Workers) _(4y)_, Docker _(11y)_, Kubernetes _(11y)_, Terraform _(11y)_
+AWS _(12y)_, Cloudflare (Pages, Workers) _(5y)_, Docker _(12y)_, Kubernetes _(12y)_, Terraform _(12y)_
 
 **Leadership:**
 
-Technical Leadership _(8y)_, Team Building _(8y)_, Mentoring _(3y)_
+Technical Leadership _(9y)_, Team Building _(9y)_, Mentoring _(4y)_
 
 
 ---
